@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T13:32:07Z",
+  "generated_at": "2026-11-29T21:49:51Z",
   "round": 8,
   "players": 502,
-  "player_updates": 96,
+  "player_updates": 129,
   "fresh_player_data": true,
   "data_confirmed": true,
   "sources_ok": 5,
@@ -15,10 +15,10 @@
       "records_extracted": 79,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 832,
-      "sha256": "fe5e3d21bc33d59cf70bcde51925f7f015902a1148cc04e36ad582338494e6d3",
+      "fetch_ms": 907,
+      "sha256": "46101dcfe3e3b6708a45b830d1fc54af093c47eee5a64e4f99b2c2cd2cf50206",
       "status": "data_applied",
-      "players_updated": 26
+      "players_updated": 27
     },
     {
       "name": "injuries_sky",
@@ -26,8 +26,8 @@
       "records_extracted": 22,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 869,
-      "sha256": "3acf8e90b2d6d3584d2dffdca08d3602d5ee95919b888e514b3f209ab93d58a8",
+      "fetch_ms": 679,
+      "sha256": "4e09c154a47780de322103edbcd4e36a30378ef1428cf11014d4288fa0a692c9",
       "status": "data_applied",
       "players_updated": 0
     },
@@ -37,8 +37,8 @@
       "records_extracted": 0,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 936,
-      "sha256": "3f2f0660c305d4c3d5079a7fcc0cc3af883df6eb14b2d6a8cedee1bdc250b9ba",
+      "fetch_ms": 1109,
+      "sha256": "08e556f3acd3c68859d58634ccabe005bd3a6777cb7c4473050bf44a49ada833",
       "status": "unsupported",
       "players_updated": 0
     },
@@ -48,33 +48,33 @@
       "records_extracted": 34,
       "source_updated_at": "29/11/2026",
       "attempts": 1,
-      "fetch_ms": 951,
-      "sha256": "2c9b10ef694cbf4f95652ad7f6b1864379ef4b698621872d0310a0435830ad74",
+      "fetch_ms": 958,
+      "sha256": "27da9a88d6933560e5f977b3a9448315e226b03a82b20f8765bdbdea1f103b4e",
       "status": "data_applied",
       "players_updated": 28
     },
     {
       "name": "lineups_fantacalcio",
       "url": "https://www.fantacalcio.it/probabili-formazioni-serie-a/",
-      "records_extracted": 464,
+      "records_extracted": 461,
       "source_updated_at": "27/11/2026 19:50",
       "attempts": 1,
-      "fetch_ms": 742,
-      "sha256": "7c360a94932a50545c4a96ba84824f34f2135ba9528c9529d696bf9f8ba81aad",
+      "fetch_ms": 1000,
+      "sha256": "69b4aba35da42b0730d9a43c1079d58c35f5763d7203cd2ef7f7577587599f9c",
       "status": "extracted",
-      "records_resolved": 414,
+      "records_resolved": 411,
       "players_updated": 0
     },
     {
       "name": "lineups_sosfanta",
       "url": "https://www.sosfanta.com/lista-formazioni/probabili-formazioni-serie-a/",
-      "records_extracted": 486,
+      "records_extracted": 463,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 970,
-      "sha256": "c3c611066fe8da36af4887c64048cb2401b95afd43b590652a13861cce362bc5",
+      "fetch_ms": 911,
+      "sha256": "2fbeddd969b72c24bbff60a679e209e8df6eecfae10bf5e0d43ba2cbd4db2fba",
       "status": "extracted",
-      "records_resolved": 429,
+      "records_resolved": 417,
       "players_updated": 0
     },
     {
@@ -83,8 +83,8 @@
       "records_extracted": 0,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 1078,
-      "sha256": "d7c5c4da5e9c369240af7af00584c2da67d01827f18a0df5cd7de74f085db22d",
+      "fetch_ms": 1207,
+      "sha256": "1059388d4a122518487ed2eb6b23de848ec3ca348f990c4ed2567a1237cb7c92",
       "status": "reachable_no_updates",
       "records_resolved": 0,
       "players_updated": 0
@@ -92,7 +92,7 @@
     {
       "name": "lineup_consensus",
       "status": "data_applied",
-      "players_updated": 42,
+      "players_updated": 74,
       "configured_sources": 3,
       "minimum_sources": 2,
       "maximum_spread": 30,
@@ -125,11 +125,11 @@
           }
         },
         {
-          "id": 2,
-          "name": "Okoye",
-          "club": "UDI",
+          "id": 501,
+          "name": "Muric",
+          "club": "SAS",
           "starter": 100.0,
-          "previous_starter": 92.5,
+          "previous_starter": 97.5,
           "confidence": "medium",
           "rule": "consensus",
           "sources": {
@@ -138,11 +138,11 @@
           }
         },
         {
-          "id": 383,
-          "name": "Abankwah",
-          "club": "UDI",
+          "id": 460,
+          "name": "Walukiewicz",
+          "club": "SAS",
           "starter": 100.0,
-          "previous_starter": 65.5,
+          "previous_starter": 97.5,
           "confidence": "medium",
           "rule": "consensus",
           "sources": {
@@ -151,11 +151,11 @@
           }
         },
         {
-          "id": 448,
-          "name": "Kabasele",
-          "club": "UDI",
+          "id": 392,
+          "name": "Idzes",
+          "club": "SAS",
           "starter": 100.0,
-          "previous_starter": 90.0,
+          "previous_starter": 97.5,
           "confidence": "medium",
           "rule": "consensus",
           "sources": {
@@ -164,11 +164,11 @@
           }
         },
         {
-          "id": 9,
-          "name": "Solet",
-          "club": "UDI",
+          "id": 399,
+          "name": "Caleta-Car",
+          "club": "SAS",
           "starter": 100.0,
-          "previous_starter": 92.5,
+          "previous_starter": 44.5,
           "confidence": "medium",
           "rule": "consensus",
           "sources": {
@@ -177,9 +177,152 @@
           }
         },
         {
-          "id": 60,
-          "name": "Vojvoda",
-          "club": "UDI",
+          "id": 30,
+          "name": "Doig",
+          "club": "SAS",
+          "starter": 97.5,
+          "previous_starter": 44.5,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 95.0,
+            "lineups_sosfanta": 100.0
+          }
+        },
+        {
+          "id": 252,
+          "name": "Thorstvedt",
+          "club": "SAS",
+          "starter": 100.0,
+          "previous_starter": 97.5,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 100.0,
+            "lineups_sosfanta": 100.0
+          }
+        },
+        {
+          "id": 65,
+          "name": "Matic",
+          "club": "SAS",
+          "starter": 100.0,
+          "previous_starter": 97.5,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 100.0,
+            "lineups_sosfanta": 100.0
+          }
+        },
+        {
+          "id": 19,
+          "name": "Berardi",
+          "club": "SAS",
+          "starter": 100.0,
+          "previous_starter": 97.5,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 100.0,
+            "lineups_sosfanta": 100.0
+          }
+        },
+        {
+          "id": 70,
+          "name": "Bowie",
+          "club": "SAS",
+          "starter": 100.0,
+          "previous_starter": 50.0,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 100.0,
+            "lineups_sosfanta": 100.0
+          }
+        },
+        {
+          "id": 198,
+          "name": "Lauriente",
+          "club": "SAS",
+          "starter": 100.0,
+          "previous_starter": 97.5,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 100.0,
+            "lineups_sosfanta": 100.0
+          }
+        },
+        {
+          "id": 488,
+          "name": "Candè",
+          "club": "SAS",
+          "starter": 20.0,
+          "previous_starter": 42.0,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 35.0,
+            "lineups_sosfanta": 5.0
+          }
+        },
+        {
+          "id": 498,
+          "name": "Milinkovic-Savic V.",
+          "club": "NAP",
+          "starter": 100.0,
+          "previous_starter": 97.5,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 100.0,
+            "lineups_sosfanta": 100.0
+          }
+        },
+        {
+          "id": 34,
+          "name": "Spinazzola",
+          "club": "NAP",
+          "starter": 100.0,
+          "previous_starter": 97.5,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 100.0,
+            "lineups_sosfanta": 100.0
+          }
+        },
+        {
+          "id": 428,
+          "name": "Beukema",
+          "club": "NAP",
+          "starter": 100.0,
+          "previous_starter": 52.5,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 100.0,
+            "lineups_sosfanta": 100.0
+          }
+        },
+        {
+          "id": 134,
+          "name": "Rrahmani",
+          "club": "NAP",
+          "starter": 100.0,
+          "previous_starter": 97.5,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 100.0,
+            "lineups_sosfanta": 100.0
+          }
+        },
+        {
+          "id": 429,
+          "name": "Olivera",
+          "club": "NAP",
           "starter": 100.0,
           "previous_starter": 47.0,
           "confidence": "medium",
@@ -190,11 +333,11 @@
           }
         },
         {
-          "id": 369,
-          "name": "Lovric",
-          "club": "UDI",
+          "id": 193,
+          "name": "Zambo Anguissa",
+          "club": "NAP",
           "starter": 100.0,
-          "previous_starter": 47.5,
+          "previous_starter": 97.5,
           "confidence": "medium",
           "rule": "consensus",
           "sources": {
@@ -203,11 +346,50 @@
           }
         },
         {
-          "id": 550,
-          "name": "Karlstrom",
+          "id": 66,
+          "name": "McTominay",
+          "club": "NAP",
+          "starter": 100.0,
+          "previous_starter": 97.5,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 100.0,
+            "lineups_sosfanta": 100.0
+          }
+        },
+        {
+          "id": 117,
+          "name": "Politano",
+          "club": "NAP",
+          "starter": 100.0,
+          "previous_starter": 97.5,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 100.0,
+            "lineups_sosfanta": 100.0
+          }
+        },
+        {
+          "id": 123,
+          "name": "Hojlund",
+          "club": "NAP",
+          "starter": 100.0,
+          "previous_starter": 97.5,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 100.0,
+            "lineups_sosfanta": 100.0
+          }
+        },
+        {
+          "id": 557,
+          "name": "Lang",
           "club": "N/D",
           "starter": 100.0,
-          "previous_starter": 92.5,
+          "previous_starter": 97.5,
           "confidence": "medium",
           "rule": "consensus",
           "sources": {
@@ -216,22 +398,9 @@
           }
         },
         {
-          "id": 343,
-          "name": "Zarraga",
-          "club": "UDI",
-          "starter": 100.0,
-          "previous_starter": 20.0,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 100.0,
-            "lineups_sosfanta": 100.0
-          }
-        },
-        {
-          "id": 82,
-          "name": "Kamara H.",
-          "club": "UDI",
+          "id": 127,
+          "name": "Svilar",
+          "club": "ROM",
           "starter": 100.0,
           "previous_starter": 92.5,
           "confidence": "medium",
@@ -242,9 +411,22 @@
           }
         },
         {
-          "id": 139,
-          "name": "Ekkelenkamp",
-          "club": "UDI",
+          "id": 28,
+          "name": "Balerdi",
+          "club": "ROM",
+          "starter": 100.0,
+          "previous_starter": 42.0,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 100.0,
+            "lineups_sosfanta": 100.0
+          }
+        },
+        {
+          "id": 57,
+          "name": "Ndicka",
+          "club": "ROM",
           "starter": 100.0,
           "previous_starter": 92.5,
           "confidence": "medium",
@@ -255,9 +437,35 @@
           }
         },
         {
-          "id": 167,
-          "name": "Zaniolo",
-          "club": "UDI",
+          "id": 31,
+          "name": "Hermoso",
+          "club": "ROM",
+          "starter": 100.0,
+          "previous_starter": 63.0,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 100.0,
+            "lineups_sosfanta": 100.0
+          }
+        },
+        {
+          "id": 181,
+          "name": "Lulli",
+          "club": "ROM",
+          "starter": 100.0,
+          "previous_starter": 52.0,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 100.0,
+            "lineups_sosfanta": 100.0
+          }
+        },
+        {
+          "id": 40,
+          "name": "Cristante",
+          "club": "ROM",
           "starter": 100.0,
           "previous_starter": 92.5,
           "confidence": "medium",
@@ -268,9 +476,61 @@
           }
         },
         {
-          "id": 0,
-          "name": "De Gea",
-          "club": "FIO",
+          "id": 64,
+          "name": "Kone M.",
+          "club": "ROM",
+          "starter": 100.0,
+          "previous_starter": 97.5,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 100.0,
+            "lineups_sosfanta": 100.0
+          }
+        },
+        {
+          "id": 185,
+          "name": "Wesley",
+          "club": "ROM",
+          "starter": 100.0,
+          "previous_starter": 54.5,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 100.0,
+            "lineups_sosfanta": 100.0
+          }
+        },
+        {
+          "id": 172,
+          "name": "Soule",
+          "club": "ROM",
+          "starter": 100.0,
+          "previous_starter": 54.5,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 100.0,
+            "lineups_sosfanta": 100.0
+          }
+        },
+        {
+          "id": 142,
+          "name": "Mora",
+          "club": "ROM",
+          "starter": 100.0,
+          "previous_starter": 57.5,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 100.0,
+            "lineups_sosfanta": 100.0
+          }
+        },
+        {
+          "id": 20,
+          "name": "Malen",
+          "club": "ROM",
           "starter": 100.0,
           "previous_starter": 92.5,
           "confidence": "medium",
@@ -281,11 +541,11 @@
           }
         },
         {
-          "id": 6,
-          "name": "Jimenez A.",
-          "club": "FIO",
+          "id": 502,
+          "name": "Thiam",
+          "club": "MON",
           "starter": 100.0,
-          "previous_starter": 90.0,
+          "previous_starter": 55.5,
           "confidence": "medium",
           "rule": "consensus",
           "sources": {
@@ -294,11 +554,11 @@
           }
         },
         {
-          "id": 379,
-          "name": "Dragusin",
-          "club": "FIO",
+          "id": 425,
+          "name": "Kouadio",
+          "club": "MON",
           "starter": 100.0,
-          "previous_starter": 87.5,
+          "previous_starter": 92.5,
           "confidence": "medium",
           "rule": "consensus",
           "sources": {
@@ -307,11 +567,11 @@
           }
         },
         {
-          "id": 443,
-          "name": "Ranieri L.",
-          "club": "FIO",
+          "id": 437,
+          "name": "Goglichidze",
+          "club": "MON",
           "starter": 100.0,
-          "previous_starter": 90.0,
+          "previous_starter": 92.5,
           "confidence": "medium",
           "rule": "consensus",
           "sources": {
@@ -320,9 +580,9 @@
           }
         },
         {
-          "id": 456,
-          "name": "Joao Mario",
-          "club": "FIO",
+          "id": 426,
+          "name": "Carboni A.",
+          "club": "MON",
           "starter": 100.0,
           "previous_starter": 82.5,
           "confidence": "medium",
@@ -333,289 +593,29 @@
           }
         },
         {
-          "id": 140,
-          "name": "Fagioli",
-          "club": "FIO",
+          "id": 78,
+          "name": "Birindelli",
+          "club": "MON",
           "starter": 100.0,
-          "previous_starter": 87.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 100.0,
-            "lineups_sosfanta": 100.0
-          }
-        },
-        {
-          "id": 112,
-          "name": "Mastantuono",
-          "club": "FIO",
-          "starter": 100.0,
-          "previous_starter": 92.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 100.0,
-            "lineups_sosfanta": 100.0
-          }
-        },
-        {
-          "id": 48,
-          "name": "Pellegrino M.",
-          "club": "FIO",
-          "starter": 100.0,
-          "previous_starter": 70.0,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 100.0,
-            "lineups_sosfanta": 100.0
-          }
-        },
-        {
-          "id": 15,
-          "name": "Njie",
-          "club": "FIO",
-          "starter": 100.0,
-          "previous_starter": 53.0,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 100.0,
-            "lineups_sosfanta": 100.0
-          }
-        },
-        {
-          "id": 501,
-          "name": "Muric",
-          "club": "SAS",
-          "starter": 97.5,
-          "previous_starter": 92.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 100.0,
-            "lineups_sosfanta": 95.0
-          }
-        },
-        {
-          "id": 460,
-          "name": "Walukiewicz",
-          "club": "SAS",
-          "starter": 97.5,
-          "previous_starter": 87.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 100.0,
-            "lineups_sosfanta": 95.0
-          }
-        },
-        {
-          "id": 392,
-          "name": "Idzes",
-          "club": "SAS",
-          "starter": 97.5,
-          "previous_starter": 92.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 100.0,
-            "lineups_sosfanta": 95.0
-          }
-        },
-        {
-          "id": 252,
-          "name": "Thorstvedt",
-          "club": "SAS",
-          "starter": 97.5,
-          "previous_starter": 87.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 100.0,
-            "lineups_sosfanta": 95.0
-          }
-        },
-        {
-          "id": 65,
-          "name": "Matic",
-          "club": "SAS",
-          "starter": 97.5,
-          "previous_starter": 92.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 100.0,
-            "lineups_sosfanta": 95.0
-          }
-        },
-        {
-          "id": 19,
-          "name": "Berardi",
-          "club": "SAS",
-          "starter": 97.5,
-          "previous_starter": 92.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 100.0,
-            "lineups_sosfanta": 95.0
-          }
-        },
-        {
-          "id": 198,
-          "name": "Lauriente",
-          "club": "SAS",
-          "starter": 97.5,
-          "previous_starter": 92.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 100.0,
-            "lineups_sosfanta": 95.0
-          }
-        },
-        {
-          "id": 415,
-          "name": "Obrador",
-          "club": "SAS",
-          "starter": 53.0,
-          "previous_starter": 55.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 55.0,
-            "lineups_sosfanta": 51.0
-          }
-        },
-        {
-          "id": 488,
-          "name": "Candè",
-          "club": "SAS",
-          "starter": 42.0,
           "previous_starter": 54.5,
           "confidence": "medium",
           "rule": "consensus",
           "sources": {
-            "lineups_fantacalcio": 35.0,
-            "lineups_sosfanta": 49.0
+            "lineups_fantacalcio": 100.0,
+            "lineups_sosfanta": 100.0
           }
         },
         {
-          "id": 179,
-          "name": "Cinquegrano",
-          "club": "SAS",
-          "starter": 50.0,
-          "previous_starter": 40.0,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 60.0,
-            "lineups_sosfanta": 40.0
-          }
-        },
-        {
-          "id": 498,
-          "name": "Milinkovic-Savic V.",
-          "club": "NAP",
-          "starter": 97.5,
-          "previous_starter": 92.5,
+          "id": 360,
+          "name": "Colombo L.",
+          "club": "MON",
+          "starter": 100.0,
+          "previous_starter": 42.5,
           "confidence": "medium",
           "rule": "consensus",
           "sources": {
             "lineups_fantacalcio": 100.0,
-            "lineups_sosfanta": 95.0
-          }
-        },
-        {
-          "id": 34,
-          "name": "Spinazzola",
-          "club": "NAP",
-          "starter": 97.5,
-          "previous_starter": 57.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 100.0,
-            "lineups_sosfanta": 95.0
-          }
-        },
-        {
-          "id": 134,
-          "name": "Rrahmani",
-          "club": "NAP",
-          "starter": 97.5,
-          "previous_starter": 87.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 100.0,
-            "lineups_sosfanta": 95.0
-          }
-        },
-        {
-          "id": 193,
-          "name": "Zambo Anguissa",
-          "club": "NAP",
-          "starter": 97.5,
-          "previous_starter": 92.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 100.0,
-            "lineups_sosfanta": 95.0
-          }
-        },
-        {
-          "id": 66,
-          "name": "McTominay",
-          "club": "NAP",
-          "starter": 97.5,
-          "previous_starter": 87.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 100.0,
-            "lineups_sosfanta": 95.0
-          }
-        },
-        {
-          "id": 117,
-          "name": "Politano",
-          "club": "NAP",
-          "starter": 97.5,
-          "previous_starter": 87.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 100.0,
-            "lineups_sosfanta": 95.0
-          }
-        },
-        {
-          "id": 123,
-          "name": "Hojlund",
-          "club": "NAP",
-          "starter": 97.5,
-          "previous_starter": 80.0,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 100.0,
-            "lineups_sosfanta": 95.0
-          }
-        },
-        {
-          "id": 557,
-          "name": "Lang",
-          "club": "N/D",
-          "starter": 97.5,
-          "previous_starter": 92.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 100.0,
-            "lineups_sosfanta": 95.0
+            "lineups_sosfanta": 100.0
           }
         }
       ],
@@ -1052,8 +1052,8 @@
     "lineups_fantacalcio:Gilmour",
     "lineups_fantacalcio:Giovane",
     "lineups_fantacalcio:Mota",
-    "lineups_fantacalcio:Liberali",
     "lineups_fantacalcio:Dossena",
+    "lineups_fantacalcio:Liberali",
     "lineups_fantacalcio:Ekhator",
     "lineups_fantacalcio:Coulibaly L.",
     "lineups_fantacalcio:Fatah",
@@ -1095,22 +1095,8 @@
     "lineups_sosfanta:Bayo V.",
     "lineups_sosfanta:Oulai",
     "lineups_sosfanta:Gilmour",
-    "lineups_sosfanta:Obrador - Doig",
-    "lineups_sosfanta:Van Der Brempt - Cinquegrano",
-    "lineups_sosfanta:Olivera - Favasuli",
     "lineups_sosfanta:Giovane",
-    "lineups_sosfanta:Mora - Soulè",
-    "lineups_sosfanta:Hermoso - Balerdi",
-    "lineups_sosfanta:Ghilardi - Mancini",
-    "lineups_sosfanta:Kouadio - Ziolkowski",
-    "lineups_sosfanta:Thiam - Tornqvist",
     "lineups_sosfanta:Mota",
-    "lineups_sosfanta:Kaiki - Valle",
-    "lineups_sosfanta:Chalobah T. - Kempf",
-    "lineups_sosfanta:Butez - Sanchez Ro.",
-    "lineups_sosfanta:Conceicao - Zhegrova",
-    "lineups_sosfanta:Cabal - Cambiaso",
-    "lineups_sosfanta:Celik - Kalulu",
     "lineups_sosfanta:Liberali",
     "lineups_sosfanta:Ekhator",
     "lineups_sosfanta:Coulibaly L.",
@@ -1119,12 +1105,15 @@
     "lineups_sosfanta:Zalewski",
     "lineups_sosfanta:Fatah - Monteiro J.",
     "lineups_sosfanta:Geubbels - Stulic",
+    "lineups_sosfanta:Tiago Gabriel - Siebert",
     "lineups_sosfanta:Gaspar K. - Siebert",
     "lineups_sosfanta:Sonzogni",
     "lineups_sosfanta:Pasalic",
     "lineups_sosfanta:Grandu",
-    "lineups_sosfanta:Deiola",
     "lineups_sosfanta:Musah",
+    "lineups_sosfanta:Mendy P. - Nzola",
+    "lineups_sosfanta:Obert - Fazzini",
+    "lineups_sosfanta:Deiola",
     "lineups_sosfanta:Fadera",
     "lineups_sosfanta:Massolin",
     "lineups_sosfanta:Trepy"
@@ -1134,5 +1123,5 @@
     "config_calendario_scaduto:aggiornare_round_e_fixtures"
   ],
   "errors": [],
-  "duration_ms": 2353
+  "duration_ms": 2089
 }
