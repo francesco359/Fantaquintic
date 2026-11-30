@@ -1,9 +1,9 @@
 {
   "schema_version": 8,
-  "generated_at": "2026-11-30T03:31:35Z",
+  "generated_at": "2026-11-30T15:42:34Z",
   "aggiornamento_riuscito": true,
   "dati_precedenti_mantenuti": false,
-  "giocatori_cambiati": 57,
+  "giocatori_cambiati": 64,
   "fonti": [
     {
       "name": "injuries_sos",
@@ -11,8 +11,8 @@
       "records_extracted": 79,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 861,
-      "sha256": "42911242e96ae13339e611918c3fbf8a33a97833797671e3b4f742fe5a78bed2",
+      "fetch_ms": 495,
+      "sha256": "a486a2a50106dfbb79875b3385794b0945ddb0c1dfe0f63a32851d812f12c7a8",
       "status": "data_applied",
       "players_updated": 27
     },
@@ -22,8 +22,8 @@
       "records_extracted": 22,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 621,
-      "sha256": "629cc54964c82167907885058595d2a5d8b5d76d46288b5a4ea1aa39759a5f85",
+      "fetch_ms": 431,
+      "sha256": "04b5b5450ab9561bb0c2f88b06c29247a4f8f42a2ad9a9df712424445e5259ef",
       "status": "data_applied",
       "players_updated": 0
     },
@@ -33,7 +33,7 @@
       "records_extracted": 0,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 1389,
+      "fetch_ms": 423,
       "sha256": "89d7f83698d61e72758b651822205b45b97049f644a98b0b829706c7d3885d17",
       "status": "unsupported",
       "players_updated": 0
@@ -44,8 +44,8 @@
       "records_extracted": 33,
       "source_updated_at": "30/11/2026",
       "attempts": 1,
-      "fetch_ms": 962,
-      "sha256": "a968e2bd79d46c3cab5f90bc32124bdeff5d12d379aa738653414a98aa63eab0",
+      "fetch_ms": 798,
+      "sha256": "e1efa2f243c84bc5d20ebea0c1092a676167fcd1a24a80916c7cdb78ac6249db",
       "status": "data_applied",
       "players_updated": 28
     },
@@ -55,7 +55,7 @@
       "records_extracted": 461,
       "source_updated_at": "27/11/2026 19:50",
       "attempts": 1,
-      "fetch_ms": 1262,
+      "fetch_ms": 279,
       "sha256": "69b4aba35da42b0730d9a43c1079d58c35f5763d7203cd2ef7f7577587599f9c",
       "status": "extracted",
       "records_resolved": 411,
@@ -64,13 +64,13 @@
     {
       "name": "lineups_sosfanta",
       "url": "https://www.sosfanta.com/lista-formazioni/probabili-formazioni-serie-a/",
-      "records_extracted": 463,
+      "records_extracted": 466,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 1136,
-      "sha256": "e1d46c21363206d4936f895cc6a39eb4ce300eb78153919a75fbab7617f492fd",
+      "fetch_ms": 223,
+      "sha256": "89a3e32e55ef73b55c65c8964cda599dd3de6f9bb70925cf26a817c36652627e",
       "status": "extracted",
-      "records_resolved": 417,
+      "records_resolved": 419,
       "players_updated": 0
     },
     {
@@ -79,8 +79,8 @@
       "records_extracted": 0,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 1462,
-      "sha256": "51078bf25813a56436c4ff4f11bff5f3e8a7ce919314d44559d0f0740b77eadb",
+      "fetch_ms": 916,
+      "sha256": "d741f315b3641cb1e62352399447e345d1b114e7bb9d98589906e26f55c9d001",
       "status": "reachable_no_updates",
       "records_resolved": 0,
       "players_updated": 0
@@ -88,7 +88,7 @@
     {
       "name": "lineup_consensus",
       "status": "data_applied",
-      "players_updated": 2,
+      "players_updated": 9,
       "configured_sources": 3,
       "minimum_sources": 2,
       "maximum_spread": 30,
@@ -118,6 +118,97 @@
           "sources": {
             "lineups_fantacalcio": 100.0,
             "lineups_sosfanta": 100.0
+          }
+        },
+        {
+          "id": 160,
+          "name": "Zappacosta",
+          "club": "ATA",
+          "starter": 60.0,
+          "previous_starter": 97.5,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 60.0,
+            "lineups_sosfanta": 60.0
+          }
+        },
+        {
+          "id": 186,
+          "name": "Ederson D.S.",
+          "club": "ATA",
+          "starter": 54.5,
+          "previous_starter": 92.5,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 60.0,
+            "lineups_sosfanta": 49.0
+          }
+        },
+        {
+          "id": 154,
+          "name": "Bernasconi",
+          "club": "ATA",
+          "starter": 40.0,
+          "previous_starter": 47.0,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 40.0,
+            "lineups_sosfanta": 40.0
+          }
+        },
+        {
+          "id": 191,
+          "name": "Samardzic",
+          "club": "ATA",
+          "starter": 44.5,
+          "previous_starter": 52.5,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 40.0,
+            "lineups_sosfanta": 49.0
+          }
+        },
+        {
+          "id": 16,
+          "name": "Rowe",
+          "club": "ATA",
+          "starter": 45.0,
+          "previous_starter": 47.0,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 45.0,
+            "lineups_sosfanta": 45.0
+          }
+        },
+        {
+          "id": 39,
+          "name": "Cisse A.",
+          "club": "MIL",
+          "starter": 50.0,
+          "previous_starter": 54.5,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 60.0,
+            "lineups_sosfanta": 40.0
+          }
+        },
+        {
+          "id": 551,
+          "name": "Hutchinson",
+          "club": "N/D",
+          "starter": 57.5,
+          "previous_starter": 50.0,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 60.0,
+            "lineups_sosfanta": 55.0
           }
         }
       ],
@@ -614,8 +705,9 @@
     "lineups_sosfanta:Geubbels - Stulic",
     "lineups_sosfanta:Tiago Gabriel - Siebert",
     "lineups_sosfanta:Gaspar K. - Siebert",
-    "lineups_sosfanta:Sonzogni",
+    "lineups_sosfanta:Zappacosta - Bernasconi",
     "lineups_sosfanta:Pasalic",
+    "lineups_sosfanta:Sonzogni",
     "lineups_sosfanta:Grandu",
     "lineups_sosfanta:Musah",
     "lineups_sosfanta:Mendy P. - Nzola",
