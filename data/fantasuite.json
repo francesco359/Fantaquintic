@@ -1,9 +1,9 @@
 {
   "schema_version": 8,
-  "generated_at": "2026-12-07T03:36:15Z",
+  "generated_at": "2026-12-07T15:41:30Z",
   "aggiornamento_riuscito": true,
   "dati_precedenti_mantenuti": false,
-  "giocatori_cambiati": 20,
+  "giocatori_cambiati": 25,
   "fonti": [
     {
       "name": "injuries_sos",
@@ -11,10 +11,10 @@
       "records_extracted": 79,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 924,
-      "sha256": "92c796ba1d027888d4e4c06754f0a6deb21cabb1d68dc69ca4674f3f61cb0a9c",
+      "fetch_ms": 516,
+      "sha256": "9ba217d5e5df3c8a553880544ee78b583a48888fcb274d5fbde32a3d169cd96c",
       "status": "data_applied",
-      "players_updated": 20
+      "players_updated": 0
     },
     {
       "name": "injuries_sky",
@@ -22,8 +22,8 @@
       "records_extracted": 22,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 412,
-      "sha256": "91797859a4d921b6c8294b479ee9e271b3594eeb11e965be446270446b398ca7",
+      "fetch_ms": 482,
+      "sha256": "17f4ea04de501f7be357b656193018ff7f3f8d861e3d9a2bfcf2829316e2929c",
       "status": "data_applied",
       "players_updated": 0
     },
@@ -33,16 +33,21 @@
       "records_extracted": 0,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 1048,
-      "sha256": "ba3bd88c64ab9ebd96c33b8ef93791f314c7ee1f1c197005e9587a511e5f0047",
+      "fetch_ms": 459,
+      "sha256": "a394b8134dc21b83c18c4b64b72f9d9f6cb4ad5eee9280d73cfd6847435d73b3",
       "status": "unsupported",
       "players_updated": 0
     },
     {
       "name": "injuries_official",
       "url": "https://www.fantacalcio-online.com/it/infortunati-serie-a",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 404: Not Found"
+      "records_extracted": 25,
+      "source_updated_at": "07/12/2026",
+      "attempts": 1,
+      "fetch_ms": 817,
+      "sha256": "150fda6342521e3ae43a32da56bccce1d6f53b800d5c5718824174157ff2b8a9",
+      "status": "data_applied",
+      "players_updated": 21
     },
     {
       "name": "lineups_fantacalcio",
@@ -50,7 +55,7 @@
       "records_extracted": 462,
       "source_updated_at": "04/12/2026 19:47",
       "attempts": 1,
-      "fetch_ms": 946,
+      "fetch_ms": 581,
       "sha256": "0ca91ac015c57184f4f0c68c31cbcd848bb7510a8c5266d87129224a28efaed4",
       "status": "extracted",
       "records_resolved": 412,
@@ -59,11 +64,11 @@
     {
       "name": "lineups_sosfanta",
       "url": "https://www.sosfanta.com/lista-formazioni/probabili-formazioni-serie-a/",
-      "records_extracted": 467,
+      "records_extracted": 468,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 934,
-      "sha256": "026d33ea3fe88002626dbeb533bfb236818257356524e5885e1576a79bd11537",
+      "fetch_ms": 661,
+      "sha256": "c392638c413b158ae28556665f6c4187c63c14b1ab08d7b56b95fc61dadddf79",
       "status": "extracted",
       "records_resolved": 417,
       "players_updated": 0
@@ -74,21 +79,74 @@
       "records_extracted": 0,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 1345,
-      "sha256": "c7f6f9965442598c89a0a232dc1ccba6e3cf3e4d26b831cf598d2dc8ca1543dd",
+      "fetch_ms": 823,
+      "sha256": "5af04eb56acde3f275be9d2734ff1594c60922b773193822410752a9a83e0695",
       "status": "reachable_no_updates",
       "records_resolved": 0,
       "players_updated": 0
     },
     {
       "name": "lineup_consensus",
-      "status": "insufficient_consensus",
-      "players_updated": 0,
+      "status": "data_applied",
+      "players_updated": 4,
       "configured_sources": 3,
       "minimum_sources": 2,
       "maximum_spread": 30,
       "single_source_bench_updates": 0,
-      "sample": [],
+      "sample": [
+        {
+          "id": 49,
+          "name": "Thuram",
+          "club": "INT",
+          "starter": 100.0,
+          "previous_starter": 0.0,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 100.0,
+            "lineups_sosfanta": 100.0
+          }
+        },
+        {
+          "id": 450,
+          "name": "Moreno M.",
+          "club": "VEN",
+          "starter": 52.0,
+          "previous_starter": 97.5,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 55.0,
+            "lineups_sosfanta": 49.0
+          }
+        },
+        {
+          "id": 438,
+          "name": "Juan Jesus",
+          "club": "VEN",
+          "starter": 92.5,
+          "previous_starter": 0.0,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 90.0,
+            "lineups_sosfanta": 95.0
+          }
+        },
+        {
+          "id": 434,
+          "name": "Bella-Kotchap",
+          "club": "VEN",
+          "starter": 48.0,
+          "previous_starter": 20.0,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 45.0,
+            "lineups_sosfanta": 51.0
+          }
+        }
+      ],
       "blocked_sample": [
         {
           "id": 83,
@@ -455,7 +513,6 @@
   "errori": [],
   "avvisi": [
     "fonte_senza_parser:votes",
-    "fonte_irraggiungibile:injuries_official",
     "config_calendario_scaduto:aggiornare_round_e_fixtures"
   ],
   "non_associati": [
@@ -493,6 +550,8 @@
     "injuries_sky:informazioni sulle modifiche contrattuali",
     "injuries_sky:o per",
     "injuries_sky:contatti",
+    "injuries_official:BAH Muhammed",
+    "injuries_official:KONE Ismaël",
     "lineups_fantacalcio:Ferguson",
     "lineups_fantacalcio:Amondarain",
     "lineups_fantacalcio:Mota",
@@ -576,6 +635,7 @@
     "lineups_sosfanta:Konaté A.",
     "lineups_sosfanta:Frigan",
     "lineups_sosfanta:Mazzocchi - Haps",
+    "lineups_sosfanta:Bella-Kotchap - Moreno M.",
     "lineups_sosfanta:Doig - Obrador",
     "lineups_sosfanta:Lauberbach",
     "lineups_sosfanta:Basic",
