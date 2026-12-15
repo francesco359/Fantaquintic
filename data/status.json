@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T14:28:42Z",
+  "generated_at": "2026-12-15T12:47:35Z",
   "round": 8,
   "players": 502,
-  "player_updates": 42,
+  "player_updates": 249,
   "fresh_player_data": true,
   "data_confirmed": true,
   "sources_ok": 5,
@@ -12,13 +12,13 @@
     {
       "name": "injuries_sos",
       "url": "https://www.sosfanta.com/indisponibili-e-squalificati/tabella-indisponibili-seriea-fantacalcio-asta-infortunati-tempi-recupero-squalificati-diffidati/",
-      "records_extracted": 82,
+      "records_extracted": 85,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 732,
-      "sha256": "064e50ce05ea332cc631b04dc8d63e042e008522422564d5e0ff5f12df8e213e",
+      "fetch_ms": 876,
+      "sha256": "b92c2360c83b0e46d49093a36effcf35d1627a44ccd71cdeab7e3801aa09c481",
       "status": "data_applied",
-      "players_updated": 20
+      "players_updated": 28
     },
     {
       "name": "injuries_sky",
@@ -26,8 +26,8 @@
       "records_extracted": 22,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 360,
-      "sha256": "41dbaff6fcc270988add106f6ad5d3ff07751341974d7347e0460d538d829196",
+      "fetch_ms": 655,
+      "sha256": "86894fc85e662eeaf1526b3900614fab0fe6c9b733180722c12684f95f23b10e",
       "status": "data_applied",
       "players_updated": 0
     },
@@ -37,8 +37,8 @@
       "records_extracted": 0,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 301,
-      "sha256": "4ce7db88028b96fb1c1978a812a1d64834e4642be11976f3b3fcf1a095451662",
+      "fetch_ms": 1312,
+      "sha256": "3aa2da8638d87f6be77745d39f6df2901ead299a7ade5b506148da39beb36465",
       "status": "unsupported",
       "players_updated": 0
     },
@@ -46,35 +46,35 @@
       "name": "injuries_official",
       "url": "https://www.fantacalcio-online.com/it/infortunati-serie-a",
       "records_extracted": 19,
-      "source_updated_at": "14/12/2026",
+      "source_updated_at": "15/12/2026",
       "attempts": 1,
-      "fetch_ms": 904,
-      "sha256": "21cb77c099a2619fe991767bda16b6741ef4a00bc3c73f556c7c0f0f80bed63f",
+      "fetch_ms": 954,
+      "sha256": "1615214099a4e9752ca833903b9ea0799f9f908bbac5ff198f96f21979ce461a",
       "status": "data_applied",
       "players_updated": 16
     },
     {
       "name": "lineups_fantacalcio",
       "url": "https://www.fantacalcio.it/probabili-formazioni-serie-a/",
-      "records_extracted": 460,
-      "source_updated_at": "11/12/2026 19:57",
+      "records_extracted": 462,
+      "source_updated_at": "15/12/2026 10:43",
       "attempts": 1,
-      "fetch_ms": 437,
-      "sha256": "63c8069aa228245faf9f1e9c65edf9bb4a476cc1d20942cc50ab89d2a1c3384e",
+      "fetch_ms": 1213,
+      "sha256": "a649409fe73919369af777ad49f5a6b4a711f06b7ccc01e9cec163ac26b4e471",
       "status": "extracted",
-      "records_resolved": 413,
+      "records_resolved": 416,
       "players_updated": 0
     },
     {
       "name": "lineups_sosfanta",
       "url": "https://www.sosfanta.com/lista-formazioni/probabili-formazioni-serie-a/",
-      "records_extracted": 462,
+      "records_extracted": 504,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 586,
-      "sha256": "c73077eaa754b7559bc06532e8db2e33ef07bd5fcbf6d4c0255ddb88b60b9f17",
+      "fetch_ms": 960,
+      "sha256": "c3cd9fac243ce5f4c99f8c42a48e0c4a2e93d400ac365fb4529675b55a221d0a",
       "status": "extracted",
-      "records_resolved": 416,
+      "records_resolved": 429,
       "players_updated": 0
     },
     {
@@ -83,8 +83,8 @@
       "records_extracted": 0,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 714,
-      "sha256": "36e1561047c1bd4d0f202baf311ffe76886d73677b9668549894a38d8ead481d",
+      "fetch_ms": 1257,
+      "sha256": "f2fd1195c3b3374882416bc40bdf7db3b9efbebb9dbbc72ed6b6cfe6754cc642",
       "status": "reachable_no_updates",
       "records_resolved": 0,
       "players_updated": 0
@@ -92,155 +92,534 @@
     {
       "name": "lineup_consensus",
       "status": "data_applied",
-      "players_updated": 6,
+      "players_updated": 205,
       "configured_sources": 3,
       "minimum_sources": 2,
       "maximum_spread": 30,
       "single_source_bench_updates": 0,
       "sample": [
         {
-          "id": 438,
-          "name": "Juan Jesus",
-          "club": "VEN",
-          "starter": 100.0,
-          "previous_starter": 0.0,
+          "id": 101,
+          "name": "Palmisani",
+          "club": "FRO",
+          "starter": 92.5,
+          "previous_starter": 100,
           "confidence": "medium",
           "rule": "consensus",
           "sources": {
-            "lineups_fantacalcio": 100.0,
-            "lineups_sosfanta": 100.0
+            "lineups_fantacalcio": 90.0,
+            "lineups_sosfanta": 95.0
           }
         },
         {
-          "id": 160,
-          "name": "Zappacosta",
-          "club": "ATA",
-          "starter": 70.0,
-          "previous_starter": 87.5,
+          "id": 84,
+          "name": "Oyono A.",
+          "club": "FRO",
+          "starter": 92.5,
+          "previous_starter": 100,
           "confidence": "medium",
           "rule": "consensus",
           "sources": {
-            "lineups_fantacalcio": 80.0,
-            "lineups_sosfanta": 60.0
+            "lineups_fantacalcio": 90.0,
+            "lineups_sosfanta": 95.0
           }
         },
         {
-          "id": 111,
-          "name": "Kessie",
-          "club": "ATA",
-          "starter": 54.5,
-          "previous_starter": 52.0,
+          "id": 420,
+          "name": "Cittadini",
+          "club": "FRO",
+          "starter": 92.5,
+          "previous_starter": 100,
           "confidence": "medium",
           "rule": "consensus",
           "sources": {
-            "lineups_fantacalcio": 60.0,
-            "lineups_sosfanta": 49.0
-          }
-        },
-        {
-          "id": 186,
-          "name": "Ederson D.S.",
-          "club": "ATA",
-          "starter": 52.0,
-          "previous_starter": 87.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 55.0,
-            "lineups_sosfanta": 49.0
-          }
-        },
-        {
-          "id": 154,
-          "name": "Bernasconi",
-          "club": "ATA",
-          "starter": 47.5,
-          "previous_starter": 40.0,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 55.0,
-            "lineups_sosfanta": 40.0
-          }
-        },
-        {
-          "id": 174,
-          "name": "Yildiz",
-          "club": "JUV",
-          "starter": 12.5,
-          "previous_starter": 0,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 20.0,
-            "lineups_sosfanta": 5.0
-          }
-        }
-      ],
-      "blocked_sample": [
-        {
-          "id": 462,
-          "name": "Arizala",
-          "reason": "spread_exceeded",
-          "sources": {
-            "lineups_fantacalcio": 40.0,
-            "lineups_sosfanta": 5.0
-          }
-        },
-        {
-          "id": 448,
-          "name": "Kabasele",
-          "reason": "spread_exceeded",
-          "sources": {
-            "lineups_fantacalcio": 60.0,
-            "lineups_sosfanta": 5.0
-          }
-        },
-        {
-          "id": 461,
-          "name": "Palma",
-          "reason": "spread_exceeded",
-          "sources": {
-            "lineups_fantacalcio": 55.0,
-            "lineups_sosfanta": 5.0
-          }
-        },
-        {
-          "id": 343,
-          "name": "Zarraga",
-          "reason": "spread_exceeded",
-          "sources": {
-            "lineups_fantacalcio": 60.0,
-            "lineups_sosfanta": 5.0
-          }
-        },
-        {
-          "id": 331,
-          "name": "Chakvetadze",
-          "reason": "spread_exceeded",
-          "sources": {
-            "lineups_fantacalcio": 60.0,
-            "lineups_sosfanta": 5.0
-          }
-        },
-        {
-          "id": 192,
-          "name": "Unai Gomez",
-          "reason": "spread_exceeded",
-          "sources": {
-            "lineups_fantacalcio": 60.0,
-            "lineups_sosfanta": 5.0
+            "lineups_fantacalcio": 90.0,
+            "lineups_sosfanta": 95.0
           }
         },
         {
           "id": 374,
           "name": "Calvani",
-          "reason": "spread_exceeded",
+          "club": "FRO",
+          "starter": 92.5,
+          "previous_starter": 65.5,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 90.0,
+            "lineups_sosfanta": 95.0
+          }
+        },
+        {
+          "id": 178,
+          "name": "Bracaglia",
+          "club": "FRO",
+          "starter": 87.5,
+          "previous_starter": 100,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 80.0,
+            "lineups_sosfanta": 95.0
+          }
+        },
+        {
+          "id": 263,
+          "name": "Masini",
+          "club": "FRO",
+          "starter": 92.5,
+          "previous_starter": 100,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 90.0,
+            "lineups_sosfanta": 95.0
+          }
+        },
+        {
+          "id": 11,
+          "name": "Calo",
+          "club": "FRO",
+          "starter": 92.5,
+          "previous_starter": 100,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 90.0,
+            "lineups_sosfanta": 95.0
+          }
+        },
+        {
+          "id": 46,
+          "name": "Ghedjemis",
+          "club": "FRO",
+          "starter": 92.5,
+          "previous_starter": 100,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 90.0,
+            "lineups_sosfanta": 95.0
+          }
+        },
+        {
+          "id": 91,
+          "name": "Schmid",
+          "club": "FRO",
+          "starter": 92.5,
+          "previous_starter": 100,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 90.0,
+            "lineups_sosfanta": 95.0
+          }
+        },
+        {
+          "id": 290,
+          "name": "Zerbin",
+          "club": "FRO",
+          "starter": 53.0,
+          "previous_starter": 100,
+          "confidence": "medium",
+          "rule": "consensus",
           "sources": {
             "lineups_fantacalcio": 55.0,
+            "lineups_sosfanta": 51.0
+          }
+        },
+        {
+          "id": 205,
+          "name": "Bobcek",
+          "club": "FRO",
+          "starter": 54.5,
+          "previous_starter": 100,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 60.0,
+            "lineups_sosfanta": 49.0
+          }
+        },
+        {
+          "id": 494,
+          "name": "Omar Fayed",
+          "club": "FRO",
+          "starter": 17.5,
+          "previous_starter": 12.5,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 30.0,
             "lineups_sosfanta": 5.0
           }
         },
+        {
+          "id": 474,
+          "name": "Amey",
+          "club": "FRO",
+          "starter": 15.0,
+          "previous_starter": 17.5,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 25.0,
+            "lineups_sosfanta": 5.0
+          }
+        },
+        {
+          "id": 95,
+          "name": "Kvernadze",
+          "club": "FRO",
+          "starter": 47.0,
+          "previous_starter": 45.0,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 45.0,
+            "lineups_sosfanta": 49.0
+          }
+        },
+        {
+          "id": 1,
+          "name": "Mandas",
+          "club": "LAZ",
+          "starter": 92.5,
+          "previous_starter": 100,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 90.0,
+            "lineups_sosfanta": 95.0
+          }
+        },
+        {
+          "id": 105,
+          "name": "Floriani Mussolini",
+          "club": "LAZ",
+          "starter": 92.5,
+          "previous_starter": 100,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 90.0,
+            "lineups_sosfanta": 95.0
+          }
+        },
+        {
+          "id": 418,
+          "name": "Leite",
+          "club": "LAZ",
+          "starter": 52.0,
+          "previous_starter": 100,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 55.0,
+            "lineups_sosfanta": 49.0
+          }
+        },
+        {
+          "id": 85,
+          "name": "Provstgaard",
+          "club": "LAZ",
+          "starter": 92.5,
+          "previous_starter": 100,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 90.0,
+            "lineups_sosfanta": 95.0
+          }
+        },
+        {
+          "id": 158,
+          "name": "Tavares N.",
+          "club": "LAZ",
+          "starter": 87.5,
+          "previous_starter": 100,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 80.0,
+            "lineups_sosfanta": 95.0
+          }
+        },
+        {
+          "id": 187,
+          "name": "Frattesi",
+          "club": "LAZ",
+          "starter": 92.5,
+          "previous_starter": 100,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 90.0,
+            "lineups_sosfanta": 95.0
+          }
+        },
+        {
+          "id": 277,
+          "name": "Belahyane",
+          "club": "LAZ",
+          "starter": 92.5,
+          "previous_starter": 100,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 90.0,
+            "lineups_sosfanta": 95.0
+          }
+        },
+        {
+          "id": 92,
+          "name": "Taylor K.",
+          "club": "LAZ",
+          "starter": 92.5,
+          "previous_starter": 100,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 90.0,
+            "lineups_sosfanta": 95.0
+          }
+        },
+        {
+          "id": 245,
+          "name": "Isaksen",
+          "club": "LAZ",
+          "starter": 92.5,
+          "previous_starter": 100,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 90.0,
+            "lineups_sosfanta": 95.0
+          }
+        },
+        {
+          "id": 199,
+          "name": "Noslin",
+          "club": "LAZ",
+          "starter": 92.5,
+          "previous_starter": 100,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 90.0,
+            "lineups_sosfanta": 95.0
+          }
+        },
+        {
+          "id": 93,
+          "name": "Zaccagni",
+          "club": "LAZ",
+          "starter": 92.5,
+          "previous_starter": 100,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 90.0,
+            "lineups_sosfanta": 95.0
+          }
+        },
+        {
+          "id": 130,
+          "name": "Doekhi",
+          "club": "LAZ",
+          "starter": 48.0,
+          "previous_starter": 52.0,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 45.0,
+            "lineups_sosfanta": 51.0
+          }
+        },
+        {
+          "id": 477,
+          "name": "Lazzari",
+          "club": "LAZ",
+          "starter": 20.0,
+          "previous_starter": 40.0,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 35.0,
+            "lineups_sosfanta": 5.0
+          }
+        },
+        {
+          "id": 407,
+          "name": "Marusic",
+          "club": "LAZ",
+          "starter": 10.0,
+          "previous_starter": 12.5,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 15.0,
+            "lineups_sosfanta": 5.0
+          }
+        },
+        {
+          "id": 478,
+          "name": "Pellegrini Lu.",
+          "club": "LAZ",
+          "starter": 15.0,
+          "previous_starter": 17.5,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 25.0,
+            "lineups_sosfanta": 5.0
+          }
+        },
+        {
+          "id": 150,
+          "name": "Falcone",
+          "club": "LEC",
+          "starter": 92.5,
+          "previous_starter": 100,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 90.0,
+            "lineups_sosfanta": 95.0
+          }
+        },
+        {
+          "id": 375,
+          "name": "Veiga D.",
+          "club": "LEC",
+          "starter": 92.5,
+          "previous_starter": 100,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 90.0,
+            "lineups_sosfanta": 95.0
+          }
+        },
+        {
+          "id": 10,
+          "name": "Tiago Gabriel",
+          "club": "LEC",
+          "starter": 87.5,
+          "previous_starter": 100,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 80.0,
+            "lineups_sosfanta": 95.0
+          }
+        },
+        {
+          "id": 408,
+          "name": "Gallo",
+          "club": "LEC",
+          "starter": 92.5,
+          "previous_starter": 100,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 90.0,
+            "lineups_sosfanta": 95.0
+          }
+        },
+        {
+          "id": 309,
+          "name": "Ngom",
+          "club": "LEC",
+          "starter": 92.5,
+          "previous_starter": 100,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 90.0,
+            "lineups_sosfanta": 95.0
+          }
+        },
+        {
+          "id": 308,
+          "name": "Maleh",
+          "club": "LEC",
+          "starter": 87.5,
+          "previous_starter": 100,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 80.0,
+            "lineups_sosfanta": 95.0
+          }
+        },
+        {
+          "id": 562,
+          "name": "N'Dri",
+          "club": "LEC",
+          "starter": 87.5,
+          "previous_starter": 100,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 80.0,
+            "lineups_sosfanta": 95.0
+          }
+        },
+        {
+          "id": 422,
+          "name": "Siebert",
+          "club": "LEC",
+          "starter": 52.0,
+          "previous_starter": 100,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 55.0,
+            "lineups_sosfanta": 49.0
+          }
+        },
+        {
+          "id": 479,
+          "name": "Jean",
+          "club": "LEC",
+          "starter": 15.0,
+          "previous_starter": 47.0,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 25.0,
+            "lineups_sosfanta": 5.0
+          }
+        },
+        {
+          "id": 358,
+          "name": "Fofana Sa.",
+          "club": "LEC",
+          "starter": 17.5,
+          "previous_starter": 20.0,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 30.0,
+            "lineups_sosfanta": 5.0
+          }
+        },
+        {
+          "id": 25,
+          "name": "Martinez Jo.",
+          "club": "INT",
+          "starter": 55.0,
+          "previous_starter": 100,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 55.0,
+            "lineups_sosfanta": 55.0
+          }
+        }
+      ],
+      "blocked_sample": [
         {
           "id": 436,
           "name": "Terzic",
@@ -273,6 +652,15 @@
           "name": "Hasa",
           "reason": "spread_exceeded",
           "sources": {
+            "lineups_fantacalcio": 50.0,
+            "lineups_sosfanta": 5.0
+          }
+        },
+        {
+          "id": 332,
+          "name": "Grillitsch",
+          "reason": "spread_exceeded",
+          "sources": {
             "lineups_fantacalcio": 40.0,
             "lineups_sosfanta": 5.0
           }
@@ -280,6 +668,16 @@
         {
           "id": 124,
           "name": "Raimondo",
+          "reason": "unavailable_conflict",
+          "starter": 45.5,
+          "sources": {
+            "lineups_fantacalcio": 40.0,
+            "lineups_sosfanta": 51.0
+          }
+        },
+        {
+          "id": 381,
+          "name": "Pedraza",
           "reason": "spread_exceeded",
           "sources": {
             "lineups_fantacalcio": 60.0,
@@ -287,26 +685,8 @@
           }
         },
         {
-          "id": 95,
-          "name": "Kvernadze",
-          "reason": "spread_exceeded",
-          "sources": {
-            "lineups_fantacalcio": 55.0,
-            "lineups_sosfanta": 5.0
-          }
-        },
-        {
-          "id": 552,
-          "name": "Fazzini",
-          "reason": "spread_exceeded",
-          "sources": {
-            "lineups_fantacalcio": 60.0,
-            "lineups_sosfanta": 5.0
-          }
-        },
-        {
-          "id": 347,
-          "name": "Gagliardini",
+          "id": 278,
+          "name": "Rovella",
           "reason": "spread_exceeded",
           "sources": {
             "lineups_fantacalcio": 50.0,
@@ -314,8 +694,18 @@
           }
         },
         {
-          "id": 201,
-          "name": "Kevin Carlos",
+          "id": 337,
+          "name": "Cataldi",
+          "reason": "unavailable_conflict",
+          "starter": 20.0,
+          "sources": {
+            "lineups_fantacalcio": 35.0,
+            "lineups_sosfanta": 5.0
+          }
+        },
+        {
+          "id": 563,
+          "name": "Dele-Bashiru",
           "reason": "spread_exceeded",
           "sources": {
             "lineups_fantacalcio": 60.0,
@@ -323,34 +713,8 @@
           }
         },
         {
-          "id": 492,
-          "name": "Gomes",
-          "reason": "only_one_source",
-          "sources": {
-            "lineups_fantacalcio": 20.0
-          }
-        },
-        {
-          "id": 450,
-          "name": "Moreno M.",
-          "reason": "spread_exceeded",
-          "sources": {
-            "lineups_fantacalcio": 40.0,
-            "lineups_sosfanta": 5.0
-          }
-        },
-        {
-          "id": 395,
-          "name": "Sagrado",
-          "reason": "spread_exceeded",
-          "sources": {
-            "lineups_fantacalcio": 40.0,
-            "lineups_sosfanta": 5.0
-          }
-        },
-        {
-          "id": 435,
-          "name": "Haps",
+          "id": 242,
+          "name": "Cancellieri",
           "reason": "spread_exceeded",
           "sources": {
             "lineups_fantacalcio": 60.0,
@@ -358,26 +722,8 @@
           }
         },
         {
-          "id": 302,
-          "name": "Perez K.",
-          "reason": "spread_exceeded",
-          "sources": {
-            "lineups_fantacalcio": 60.0,
-            "lineups_sosfanta": 5.0
-          }
-        },
-        {
-          "id": 344,
-          "name": "Helgason",
-          "reason": "spread_exceeded",
-          "sources": {
-            "lineups_fantacalcio": 40.0,
-            "lineups_sosfanta": 5.0
-          }
-        },
-        {
-          "id": 362,
-          "name": "Dagasso",
+          "id": 141,
+          "name": "Gudmundsson A.",
           "reason": "spread_exceeded",
           "sources": {
             "lineups_fantacalcio": 55.0,
@@ -385,21 +731,40 @@
           }
         },
         {
-          "id": 333,
-          "name": "Fernandez T.",
+          "id": 98,
+          "name": "Pinamonti",
           "reason": "spread_exceeded",
           "sources": {
-            "lineups_fantacalcio": 50.0,
+            "lineups_fantacalcio": 55.0,
             "lineups_sosfanta": 5.0
           }
         },
         {
-          "id": 213,
-          "name": "Rrahmani Al.",
+          "id": 106,
+          "name": "Gaspar K.",
+          "reason": "unavailable_conflict",
+          "starter": 52.0,
+          "sources": {
+            "lineups_fantacalcio": 55.0,
+            "lineups_sosfanta": 49.0
+          }
+        },
+        {
+          "id": 545,
+          "name": "Geubbels",
           "reason": "spread_exceeded",
           "sources": {
-            "lineups_fantacalcio": 40.0,
-            "lineups_sosfanta": 5.0
+            "lineups_fantacalcio": 90.0,
+            "lineups_sosfanta": 55.0
+          }
+        },
+        {
+          "id": 189,
+          "name": "Monteiro J.",
+          "reason": "spread_exceeded",
+          "sources": {
+            "lineups_fantacalcio": 80.0,
+            "lineups_sosfanta": 49.0
           }
         },
         {
@@ -412,26 +777,8 @@
           }
         },
         {
-          "id": 479,
-          "name": "Jean",
-          "reason": "spread_exceeded",
-          "sources": {
-            "lineups_fantacalcio": 50.0,
-            "lineups_sosfanta": 5.0
-          }
-        },
-        {
           "id": 338,
           "name": "Gorter",
-          "reason": "spread_exceeded",
-          "sources": {
-            "lineups_fantacalcio": 55.0,
-            "lineups_sosfanta": 5.0
-          }
-        },
-        {
-          "id": 358,
-          "name": "Fofana Sa.",
           "reason": "spread_exceeded",
           "sources": {
             "lineups_fantacalcio": 40.0,
@@ -443,25 +790,78 @@
           "name": "Kaba",
           "reason": "only_one_source",
           "sources": {
-            "lineups_fantacalcio": 30.0
+            "lineups_fantacalcio": 55.0
           }
         },
         {
-          "id": 214,
-          "name": "Stulic",
+          "id": 29,
+          "name": "Bastoni",
+          "reason": "only_one_source",
+          "sources": {
+            "lineups_fantacalcio": 70.0
+          }
+        },
+        {
+          "id": 62,
+          "name": "Barella",
           "reason": "spread_exceeded",
           "sources": {
             "lineups_fantacalcio": 60.0,
+            "lineups_sosfanta": 95.0
+          }
+        },
+        {
+          "id": 14,
+          "name": "Jones C.",
+          "reason": "spread_exceeded",
+          "sources": {
+            "lineups_fantacalcio": 45.0,
             "lineups_sosfanta": 5.0
           }
         },
         {
-          "id": 219,
-          "name": "Sulemana K.",
+          "id": 241,
+          "name": "Sucic P.",
           "reason": "spread_exceeded",
           "sources": {
             "lineups_fantacalcio": 40.0,
+            "lineups_sosfanta": 95.0
+          }
+        },
+        {
+          "id": 49,
+          "name": "Thuram",
+          "reason": "unavailable_conflict",
+          "starter": 44.5,
+          "sources": {
+            "lineups_fantacalcio": 40.0,
+            "lineups_sosfanta": 49.0
+          }
+        },
+        {
+          "id": 120,
+          "name": "Bonny",
+          "reason": "spread_exceeded",
+          "sources": {
+            "lineups_fantacalcio": 55.0,
             "lineups_sosfanta": 5.0
+          }
+        },
+        {
+          "id": 454,
+          "name": "Van Der Brempt",
+          "reason": "spread_exceeded",
+          "sources": {
+            "lineups_fantacalcio": 60.0,
+            "lineups_sosfanta": 95.0
+          }
+        },
+        {
+          "id": 523,
+          "name": "Turati",
+          "reason": "only_one_source",
+          "sources": {
+            "lineups_fantacalcio": 5.0
           }
         },
         {
@@ -469,16 +869,7 @@
           "name": "Walukiewicz",
           "reason": "spread_exceeded",
           "sources": {
-            "lineups_fantacalcio": 60.0,
-            "lineups_sosfanta": 5.0
-          }
-        },
-        {
-          "id": 30,
-          "name": "Doig",
-          "reason": "spread_exceeded",
-          "sources": {
-            "lineups_fantacalcio": 60.0,
+            "lineups_fantacalcio": 40.0,
             "lineups_sosfanta": 5.0
           }
         },
@@ -498,15 +889,6 @@
           "starter": 10.0,
           "sources": {
             "lineups_fantacalcio": 15.0,
-            "lineups_sosfanta": 5.0
-          }
-        },
-        {
-          "id": 251,
-          "name": "Bakola",
-          "reason": "spread_exceeded",
-          "sources": {
-            "lineups_fantacalcio": 60.0,
             "lineups_sosfanta": 5.0
           }
         },
@@ -533,14 +915,80 @@
           "name": "Volpato",
           "reason": "spread_exceeded",
           "sources": {
+            "lineups_fantacalcio": 50.0,
+            "lineups_sosfanta": 5.0
+          }
+        },
+        {
+          "id": 70,
+          "name": "Bowie",
+          "reason": "unavailable_conflict",
+          "starter": 42.5,
+          "sources": {
+            "lineups_fantacalcio": 40.0,
+            "lineups_sosfanta": 45.0
+          }
+        },
+        {
+          "id": 279,
+          "name": "Bernabè",
+          "reason": "spread_exceeded",
+          "sources": {
+            "lineups_fantacalcio": 90.0,
+            "lineups_sosfanta": 45.0
+          }
+        },
+        {
+          "id": 469,
+          "name": "Drobnic",
+          "reason": "spread_exceeded",
+          "sources": {
+            "lineups_fantacalcio": 40.0,
+            "lineups_sosfanta": 5.0
+          }
+        },
+        {
+          "id": 341,
+          "name": "Cremaschi",
+          "reason": "spread_exceeded",
+          "sources": {
             "lineups_fantacalcio": 55.0,
             "lineups_sosfanta": 5.0
+          }
+        },
+        {
+          "id": 349,
+          "name": "Sierro",
+          "reason": "spread_exceeded",
+          "sources": {
+            "lineups_fantacalcio": 40.0,
+            "lineups_sosfanta": 5.0
+          }
+        },
+        {
+          "id": 558,
+          "name": "Tourè E.",
+          "reason": "spread_exceeded",
+          "sources": {
+            "lineups_fantacalcio": 40.0,
+            "lineups_sosfanta": 5.0
+          }
+        },
+        {
+          "id": 99,
+          "name": "Romero D.",
+          "reason": "unavailable_conflict",
+          "starter": 54.5,
+          "sources": {
+            "lineups_fantacalcio": 60.0,
+            "lineups_sosfanta": 49.0
           }
         }
       ]
     }
   ],
   "unmatched": [
+    "injuries_sos:Ferguson",
     "injuries_sos:Ilic",
     "injuries_sos:Terracciano",
     "injuries_sos:Fabbian",
@@ -578,12 +1026,35 @@
     "injuries_sky:contatti",
     "injuries_official:BAH Muhammed",
     "injuries_official:KONE Ismaël",
-    "lineups_fantacalcio:Bayo V.",
-    "lineups_fantacalcio:Miller L.",
-    "lineups_fantacalcio:Vinciati",
     "lineups_fantacalcio:Cichella",
-    "lineups_fantacalcio:Grandu",
+    "lineups_fantacalcio:Coulibaly L.",
+    "lineups_fantacalcio:Borbei",
+    "lineups_fantacalcio:Fatah",
+    "lineups_fantacalcio:Mkhitaryan",
+    "lineups_fantacalcio:Luis Henrique",
+    "lineups_fantacalcio:Lavelli",
+    "lineups_fantacalcio:Ghion",
+    "lineups_fantacalcio:Skjellerup",
+    "lineups_fantacalcio:Nicolussi Caviglia",
+    "lineups_fantacalcio:Keita M.",
+    "lineups_fantacalcio:Elphege",
+    "lineups_fantacalcio:Frigan",
+    "lineups_fantacalcio:Konate A.",
+    "lineups_fantacalcio:Musah",
+    "lineups_fantacalcio:Dossena",
+    "lineups_fantacalcio:Papaccioli",
+    "lineups_fantacalcio:Liberali",
+    "lineups_fantacalcio:Ekhator",
+    "lineups_fantacalcio:Ndour",
+    "lineups_fantacalcio:Oulai",
+    "lineups_fantacalcio:Brescianini",
+    "lineups_fantacalcio:Amondarain",
+    "lineups_fantacalcio:Braganca",
+    "lineups_fantacalcio:Oristanio",
+    "lineups_fantacalcio:Pellegri",
+    "lineups_fantacalcio:Deiola",
     "lineups_fantacalcio:Fadera",
+    "lineups_fantacalcio:Grandu",
     "lineups_fantacalcio:Massolin",
     "lineups_fantacalcio:Sulev",
     "lineups_fantacalcio:Trepy",
@@ -591,91 +1062,87 @@
     "lineups_fantacalcio:Basic",
     "lineups_fantacalcio:Lauberbach",
     "lineups_fantacalcio:Adorante",
-    "lineups_fantacalcio:Coulibaly L.",
-    "lineups_fantacalcio:Borbei",
-    "lineups_fantacalcio:Fatah",
-    "lineups_fantacalcio:Ghion",
-    "lineups_fantacalcio:Kulla",
-    "lineups_fantacalcio:Skjellerup",
-    "lineups_fantacalcio:Dossena",
-    "lineups_fantacalcio:Papaccioli",
-    "lineups_fantacalcio:Liberali",
-    "lineups_fantacalcio:Ferguson",
-    "lineups_fantacalcio:Amondarain",
-    "lineups_fantacalcio:Mkhitaryan",
-    "lineups_fantacalcio:Luis Henrique",
-    "lineups_fantacalcio:Lavelli",
-    "lineups_fantacalcio:Braganca",
-    "lineups_fantacalcio:Oristanio",
-    "lineups_fantacalcio:Pellegri",
-    "lineups_fantacalcio:Nicolussi Caviglia",
-    "lineups_fantacalcio:Keita M.",
-    "lineups_fantacalcio:Elphege",
-    "lineups_fantacalcio:Frigan",
-    "lineups_fantacalcio:Konate A.",
-    "lineups_fantacalcio:Ndour",
-    "lineups_fantacalcio:Oulai",
-    "lineups_fantacalcio:Brescianini",
-    "lineups_fantacalcio:Gilmour",
-    "lineups_fantacalcio:Giovane",
-    "lineups_fantacalcio:Musah",
+    "lineups_fantacalcio:Mota",
+    "lineups_fantacalcio:Traorè Hj.",
+    "lineups_fantacalcio:Bayo V.",
+    "lineups_fantacalcio:Miller L.",
+    "lineups_fantacalcio:Vinciati",
     "lineups_fantacalcio:Elmas",
     "lineups_fantacalcio:Zalewski",
     "lineups_fantacalcio:Pasalic",
-    "lineups_fantacalcio:Traorè Hj.",
-    "lineups_fantacalcio:Ekhator",
-    "lineups_fantacalcio:Mota",
-    "lineups_sosfanta:Bayo V.",
-    "lineups_sosfanta:Miller L.",
+    "lineups_fantacalcio:Gilmour",
+    "lineups_fantacalcio:Giovane",
+    "lineups_sosfanta:Raimondo - Bobcek",
+    "lineups_sosfanta:Zerbin - Kvernadze",
+    "lineups_sosfanta:Doekhi - Leite",
     "lineups_sosfanta:Cichella",
-    "lineups_sosfanta:Grandu",
-    "lineups_sosfanta:Basic",
-    "lineups_sosfanta:Fadera",
-    "lineups_sosfanta:Massolin",
-    "lineups_sosfanta:Trepy",
-    "lineups_sosfanta:Adorante",
-    "lineups_sosfanta:Lauberbach",
     "lineups_sosfanta:Coulibaly L.",
-    "lineups_sosfanta:Fatah",
-    "lineups_sosfanta:Skjellerup",
-    "lineups_sosfanta:Ferguson",
-    "lineups_sosfanta:Liberali",
-    "lineups_sosfanta:Amondarain",
-    "lineups_sosfanta:Braganca",
-    "lineups_sosfanta:Luis Henrique",
     "lineups_sosfanta:Mkhitaryan",
-    "lineups_sosfanta:Oristanio",
-    "lineups_sosfanta:Pellegri",
+    "lineups_sosfanta:Geubbels - Stulic",
+    "lineups_sosfanta:Mkhitaryan - Stankovic A.",
+    "lineups_sosfanta:Stones - Bisseck",
+    "lineups_sosfanta:Fatah",
+    "lineups_sosfanta:Luis Henrique",
     "lineups_sosfanta:Keita M.",
     "lineups_sosfanta:Nicolussi Caviglia",
-    "lineups_sosfanta:Elphege",
     "lineups_sosfanta:Frigan",
+    "lineups_sosfanta:Elphege",
+    "lineups_sosfanta:Sulemana I. - Bakola",
+    "lineups_sosfanta:Obrador - Doig",
+    "lineups_sosfanta:Frigan - Romero D.",
+    "lineups_sosfanta:Almqvist - Britschgi",
+    "lineups_sosfanta:Skjellerup",
+    "lineups_sosfanta:Konaté A.",
+    "lineups_sosfanta:Musah",
+    "lineups_sosfanta:Tomori - Bartesaghi",
+    "lineups_sosfanta:Baturina - Caqueret",
+    "lineups_sosfanta:Valle - Kaiki",
+    "lineups_sosfanta:Kempf - Couto",
+    "lineups_sosfanta:Butez - Sanchez Ro.",
+    "lineups_sosfanta:Liberali",
+    "lineups_sosfanta:Dybala - Mora",
+    "lineups_sosfanta:Ghilardi - Rensch",
+    "lineups_sosfanta:Kolo Muani - Conceicao",
+    "lineups_sosfanta:Alajbegovic - Conceicao",
+    "lineups_sosfanta:Ekhator",
     "lineups_sosfanta:Ndour",
     "lineups_sosfanta:Oulai",
     "lineups_sosfanta:Brescianini",
-    "lineups_sosfanta:Konaté A.",
-    "lineups_sosfanta:Rrahmani",
-    "lineups_sosfanta:Gilmour",
-    "lineups_sosfanta:Giovane",
-    "lineups_sosfanta:Musah",
-    "lineups_sosfanta:Elmas",
-    "lineups_sosfanta:Zalewski",
-    "lineups_sosfanta:Traorè Hj.",
-    "lineups_sosfanta:Zappacosta - Bernasconi",
-    "lineups_sosfanta:Sow - Wiafe",
-    "lineups_sosfanta:Pasalic",
-    "lineups_sosfanta:Sonzogni",
+    "lineups_sosfanta:Atta - Gnonto",
+    "lineups_sosfanta:Joao Mario - Viery",
+    "lineups_sosfanta:Bernardeschi - Libra",
+    "lineups_sosfanta:Amondarain",
     "lineups_sosfanta:Mota",
-    "lineups_sosfanta:Kelly L. - Lucumì",
-    "lineups_sosfanta:Alajbegovic - Boga",
+    "lineups_sosfanta:Adams A. - Adorante",
+    "lineups_sosfanta:Sohm - Dagasso",
+    "lineups_sosfanta:Bella-Kotchap - Moreno M.",
+    "lineups_sosfanta:Robinson J. - Cutrone",
     "lineups_sosfanta:Thiam - Tornqvist",
-    "lineups_sosfanta:Varela G. - Cutrone",
-    "lineups_sosfanta:Ekhator"
+    "lineups_sosfanta:Adorante",
+    "lineups_sosfanta:Basic",
+    "lineups_sosfanta:Lauberbach",
+    "lineups_sosfanta:Braganca",
+    "lineups_sosfanta:Deiola",
+    "lineups_sosfanta:Grandu",
+    "lineups_sosfanta:Casadei - Vlasic",
+    "lineups_sosfanta:Braganca - Fitz-Jim",
+    "lineups_sosfanta:Patterson - Fortini",
+    "lineups_sosfanta:Perri - Mascardi",
+    "lineups_sosfanta:Oristanio",
+    "lineups_sosfanta:Pellegri",
+    "lineups_sosfanta:Fadera",
+    "lineups_sosfanta:Massolin",
+    "lineups_sosfanta:Trepy",
+    "lineups_sosfanta:Vasquez",
+    "lineups_sosfanta:Traorè Hj.",
+    "lineups_sosfanta:Bayo V.",
+    "lineups_sosfanta:Mitaj - El Shaarawy",
+    "lineups_sosfanta:Sow - Baldanzi"
   ],
   "warnings": [
     "fonte_senza_parser:votes",
     "config_calendario_scaduto:aggiornare_round_e_fixtures"
   ],
   "errors": [],
-  "duration_ms": 1702
+  "duration_ms": 2635
 }
