@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T01:27:45Z",
+  "generated_at": "2026-12-17T08:35:22Z",
   "round": 8,
   "players": 502,
-  "player_updates": 49,
+  "player_updates": 28,
   "fresh_player_data": true,
   "data_confirmed": true,
   "sources_ok": 5,
@@ -15,10 +15,10 @@
       "records_extracted": 81,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 374,
-      "sha256": "21d6675e30a561798789eb53a6a17a79fd67f7ffea094259f74bce7ee5fd873d",
+      "fetch_ms": 713,
+      "sha256": "b506704c7111f8651e99a1a9851e77ede34a971edc456f3c91523ffb26a75754",
       "status": "data_applied",
-      "players_updated": 17
+      "players_updated": 13
     },
     {
       "name": "injuries_sky",
@@ -26,8 +26,8 @@
       "records_extracted": 22,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 222,
-      "sha256": "12f951d8cae3206a0daeb4231203e25fdd712f60180c93efabc7b07b5d03635e",
+      "fetch_ms": 494,
+      "sha256": "2e06638cfa6661f926db5aa948efc4db6081190fcb1c83f3c4112c7cfa95cad1",
       "status": "data_applied",
       "players_updated": 0
     },
@@ -37,19 +37,19 @@
       "records_extracted": 0,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 748,
-      "sha256": "8ca8fe3ddaaf0a3402c67229713c8b938b2ac14356bb58fdae2feec0fe5e62bd",
+      "fetch_ms": 731,
+      "sha256": "e1b80ae62652b1fce07a1595463eea926624875701528ac7700aa8497a995b8e",
       "status": "unsupported",
       "players_updated": 0
     },
     {
       "name": "injuries_official",
       "url": "https://www.fantacalcio-online.com/it/infortunati-serie-a",
-      "records_extracted": 17,
+      "records_extracted": 16,
       "source_updated_at": "17/12/2026",
       "attempts": 1,
-      "fetch_ms": 628,
-      "sha256": "29063e7c5a11a05d1ec8f6204ddb3c021c9c4d14f5239cff61b2b998a8470715",
+      "fetch_ms": 701,
+      "sha256": "6bb51a9b11bdaaaa0a7991376387538f7ae8e2c74374d19887e1892bd550b5b5",
       "status": "data_applied",
       "players_updated": 14
     },
@@ -59,7 +59,7 @@
       "records_extracted": 465,
       "source_updated_at": "16/12/2026 17:54",
       "attempts": 1,
-      "fetch_ms": 674,
+      "fetch_ms": 353,
       "sha256": "bbf9051218ff7418d34e91b0fd8dd04fab2df6d131705e6300fda8cedeaae50d",
       "status": "extracted",
       "records_resolved": 420,
@@ -71,8 +71,8 @@
       "records_extracted": 517,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 633,
-      "sha256": "a28642c3c3878957c15558f76f10d0a457ce78a4091bfbd9e3a8bd714ae6d82d",
+      "fetch_ms": 792,
+      "sha256": "d8bf2351dbfe485b5b29135d3958df4aa347feebbadbc1df86299395170122d7",
       "status": "extracted",
       "records_resolved": 436,
       "players_updated": 0
@@ -83,8 +83,8 @@
       "records_extracted": 0,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 685,
-      "sha256": "649cc8095f25f6a63ffe1cee26ad6ec2fe93fdd96f4e3d6220e14cbe5692ab64",
+      "fetch_ms": 1038,
+      "sha256": "0b189cf3a767541110d25fead9418ccf65c319991ad96731f4bdf37081237049",
       "status": "reachable_no_updates",
       "records_resolved": 0,
       "players_updated": 0
@@ -92,154 +92,12 @@
     {
       "name": "lineup_consensus",
       "status": "data_applied",
-      "players_updated": 18,
+      "players_updated": 1,
       "configured_sources": 3,
       "minimum_sources": 2,
       "maximum_spread": 30,
-      "single_source_bench_updates": 1,
+      "single_source_bench_updates": 0,
       "sample": [
-        {
-          "id": 494,
-          "name": "Omar Fayed",
-          "club": "FRO",
-          "starter": 37.5,
-          "previous_starter": 17.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 30.0,
-            "lineups_sosfanta": 45.0
-          }
-        },
-        {
-          "id": 93,
-          "name": "Zaccagni",
-          "club": "LAZ",
-          "starter": 63.0,
-          "previous_starter": 85.0,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 75.0,
-            "lineups_sosfanta": 51.0
-          }
-        },
-        {
-          "id": 98,
-          "name": "Pinamonti",
-          "club": "LAZ",
-          "starter": 52.0,
-          "previous_starter": 50.0,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 55.0,
-            "lineups_sosfanta": 49.0
-          }
-        },
-        {
-          "id": 422,
-          "name": "Siebert",
-          "club": "LEC",
-          "starter": 52.0,
-          "previous_starter": 47.0,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 55.0,
-            "lineups_sosfanta": 49.0
-          }
-        },
-        {
-          "id": 311,
-          "name": "Loftus-Cheek",
-          "club": "MIL",
-          "starter": 17.5,
-          "previous_starter": 0,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 30.0,
-            "lineups_sosfanta": 5.0
-          }
-        },
-        {
-          "id": 6,
-          "name": "Jimenez A.",
-          "club": "FIO",
-          "starter": 87.5,
-          "previous_starter": 92.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 80.0,
-            "lineups_sosfanta": 95.0
-          }
-        },
-        {
-          "id": 379,
-          "name": "Dragusin",
-          "club": "FIO",
-          "starter": 90.0,
-          "previous_starter": 92.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 85.0,
-            "lineups_sosfanta": 95.0
-          }
-        },
-        {
-          "id": 161,
-          "name": "Atta",
-          "club": "FIO",
-          "starter": 52.5,
-          "previous_starter": 58.0,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 60.0,
-            "lineups_sosfanta": 45.0
-          }
-        },
-        {
-          "id": 140,
-          "name": "Fagioli",
-          "club": "FIO",
-          "starter": 35.0,
-          "previous_starter": 100,
-          "confidence": "low",
-          "rule": "single_source_bench_downgrade",
-          "sources": {
-            "lineups_fantacalcio": 35.0
-          }
-        },
-        {
-          "id": 15,
-          "name": "Njie",
-          "club": "FIO",
-          "starter": 54.5,
-          "previous_starter": 47.0,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 60.0,
-            "lineups_sosfanta": 49.0
-          }
-        },
-        {
-          "id": 88,
-          "name": "Goncalves P.",
-          "club": "FIO",
-          "starter": 44.5,
-          "previous_starter": 65.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 40.0,
-            "lineups_sosfanta": 49.0
-          }
-        },
         {
           "id": 438,
           "name": "Juan Jesus",
@@ -251,84 +109,6 @@
           "sources": {
             "lineups_fantacalcio": 90.0,
             "lineups_sosfanta": 95.0
-          }
-        },
-        {
-          "id": 484,
-          "name": "Mazzocchi",
-          "club": "VEN",
-          "starter": 60.0,
-          "previous_starter": 100,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 60.0,
-            "lineups_sosfanta": 60.0
-          }
-        },
-        {
-          "id": 435,
-          "name": "Haps",
-          "club": "VEN",
-          "starter": 40.0,
-          "previous_starter": 55.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 40.0,
-            "lineups_sosfanta": 40.0
-          }
-        },
-        {
-          "id": 111,
-          "name": "Kessie",
-          "club": "ATA",
-          "starter": 52.0,
-          "previous_starter": 54.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 55.0,
-            "lineups_sosfanta": 49.0
-          }
-        },
-        {
-          "id": 186,
-          "name": "Ederson D.S.",
-          "club": "ATA",
-          "starter": 53.0,
-          "previous_starter": 52.0,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 55.0,
-            "lineups_sosfanta": 51.0
-          }
-        },
-        {
-          "id": 180,
-          "name": "Di Lorenzo",
-          "club": "NAP",
-          "starter": 87.5,
-          "previous_starter": 92.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 80.0,
-            "lineups_sosfanta": 95.0
-          }
-        },
-        {
-          "id": 193,
-          "name": "Zambo Anguissa",
-          "club": "NAP",
-          "starter": 34.5,
-          "previous_starter": 82.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 20.0,
-            "lineups_sosfanta": 49.0
           }
         }
       ],
@@ -858,5 +638,5 @@
     "config_calendario_scaduto:aggiornare_round_e_fixtures"
   ],
   "errors": [],
-  "duration_ms": 1707
+  "duration_ms": 2271
 }
