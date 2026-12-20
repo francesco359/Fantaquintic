@@ -1,9 +1,9 @@
 {
   "schema_version": 8,
-  "generated_at": "2026-12-19T23:10:45Z",
+  "generated_at": "2026-12-20T05:17:04Z",
   "aggiornamento_riuscito": true,
   "dati_precedenti_mantenuti": false,
-  "giocatori_cambiati": 30,
+  "giocatori_cambiati": 26,
   "fonti": [
     {
       "name": "injuries_sos",
@@ -11,8 +11,8 @@
       "records_extracted": 76,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 650,
-      "sha256": "682465a131cac61d5a20756a481ba6891b41e5e2c3e4e3d92276b56e6fb41733",
+      "fetch_ms": 589,
+      "sha256": "11278011699402b82ddd511ee575047b232c8ad1fba24ba38a74fb8573ac8e00",
       "status": "data_applied",
       "players_updated": 12
     },
@@ -22,8 +22,8 @@
       "records_extracted": 22,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 290,
-      "sha256": "7b958c28afbb8ac84faa039e925b31bd4f71e1ef9e8cad40f672ff00e5260569",
+      "fetch_ms": 772,
+      "sha256": "bdb699e39a5c7d849dc2e9418b2fb76941195cd12d0ee9a8453751d6bcd5efff",
       "status": "data_applied",
       "players_updated": 0
     },
@@ -33,8 +33,8 @@
       "records_extracted": 0,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 775,
-      "sha256": "516c03368f9b3fc6358ac1ffa6f1d60bfd0a47196ecffa16e580e9b2991c054d",
+      "fetch_ms": 747,
+      "sha256": "eb6602176160db4a92c54c38a237b6552c10d4bd856f183fbbb1c2b1afc3ea9e",
       "status": "unsupported",
       "players_updated": 0
     },
@@ -44,8 +44,8 @@
       "records_extracted": 16,
       "source_updated_at": "20/12/2026",
       "attempts": 1,
-      "fetch_ms": 1053,
-      "sha256": "fae22f7f6d9b44a7b1527b3e38fc23506eaa7d9bf086ad99aacb0c2560dc47bf",
+      "fetch_ms": 695,
+      "sha256": "1b056b3aad5fb8f84ab9a242dc0f640ece8a6fb156bd55f44282dda3a7d0b446",
       "status": "data_applied",
       "players_updated": 13
     },
@@ -55,7 +55,7 @@
       "records_extracted": 459,
       "source_updated_at": "18/12/2026 17:44",
       "attempts": 1,
-      "fetch_ms": 430,
+      "fetch_ms": 738,
       "sha256": "0fb7b11d26d251e274d26ed081927eaca97b3564d588b2c4e56eeaa604ec2cec",
       "status": "extracted",
       "records_resolved": 414,
@@ -67,8 +67,8 @@
       "records_extracted": 485,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 1094,
-      "sha256": "32080520219c70c3191d6b3b749e3b745b49bfb77e9de70a8d44ba21d740fde0",
+      "fetch_ms": 746,
+      "sha256": "559e94f8c73536209bddaa61298ebc52193827dcf2a73ac82b73d7b174fce28c",
       "status": "extracted",
       "records_resolved": 427,
       "players_updated": 0
@@ -79,8 +79,8 @@
       "records_extracted": 0,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 1101,
-      "sha256": "f8764d378006f929b0be5cdadd8dd80ca646c3358f9c61cce9d2234855ac20d2",
+      "fetch_ms": 897,
+      "sha256": "9a6e2cb619e3447081e870f6b873a4ce54868bccfd7f0e08fc18d75fc0db6c54",
       "status": "reachable_no_updates",
       "records_resolved": 0,
       "players_updated": 0
@@ -88,64 +88,12 @@
     {
       "name": "lineup_consensus",
       "status": "data_applied",
-      "players_updated": 5,
+      "players_updated": 1,
       "configured_sources": 3,
       "minimum_sources": 2,
       "maximum_spread": 30,
       "single_source_bench_updates": 0,
       "sample": [
-        {
-          "id": 443,
-          "name": "Ranieri L.",
-          "club": "FIO",
-          "starter": 55.5,
-          "previous_starter": 100,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 60.0,
-            "lineups_sosfanta": 51.0
-          }
-        },
-        {
-          "id": 380,
-          "name": "Dodò",
-          "club": "FIO",
-          "starter": 52.0,
-          "previous_starter": 12.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 55.0,
-            "lineups_sosfanta": 49.0
-          }
-        },
-        {
-          "id": 88,
-          "name": "Goncalves P.",
-          "club": "FIO",
-          "starter": 45.5,
-          "previous_starter": 44.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 40.0,
-            "lineups_sosfanta": 51.0
-          }
-        },
-        {
-          "id": 210,
-          "name": "Gnonto",
-          "club": "FIO",
-          "starter": 52.0,
-          "previous_starter": 54.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 55.0,
-            "lineups_sosfanta": 49.0
-          }
-        },
         {
           "id": 438,
           "name": "Juan Jesus",
