@@ -1,9 +1,9 @@
 {
   "schema_version": 8,
-  "generated_at": "2026-12-22T06:50:17Z",
+  "generated_at": "2026-12-22T15:57:19Z",
   "aggiornamento_riuscito": true,
   "dati_precedenti_mantenuti": false,
-  "giocatori_cambiati": 22,
+  "giocatori_cambiati": 23,
   "fonti": [
     {
       "name": "injuries_sos",
@@ -11,10 +11,10 @@
       "records_extracted": 80,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 607,
-      "sha256": "0fc4207d7a1698d605eae80d0abb6b469a6f46f76dba3189c1f2dde32cb77ab9",
+      "fetch_ms": 412,
+      "sha256": "4103f11f6588bf91ea03dc7ee925fba26a8cd901674045e7ad242443c195abda",
       "status": "data_applied",
-      "players_updated": 11
+      "players_updated": 12
     },
     {
       "name": "injuries_sky",
@@ -22,8 +22,8 @@
       "records_extracted": 22,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 823,
-      "sha256": "6e5d59a1673ac40362b181b98725db29de857109025942e01622e44d99a264e3",
+      "fetch_ms": 340,
+      "sha256": "8b76116f6ac5c3cd45c995b75ae9d50fae9b73ca452a250a6bbf49936157169b",
       "status": "data_applied",
       "players_updated": 0
     },
@@ -33,7 +33,7 @@
       "records_extracted": 0,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 1140,
+      "fetch_ms": 545,
       "sha256": "cac7162e9c9f43f0c38bb1d4ec0aa1d80968fd7e4f23bea775f776d84686ab1c",
       "status": "unsupported",
       "players_updated": 0
@@ -44,8 +44,8 @@
       "records_extracted": 13,
       "source_updated_at": "22/12/2026",
       "attempts": 1,
-      "fetch_ms": 1009,
-      "sha256": "105ebef3a13f9d0b6362e017876f128e6ede9ecdfac763e853895d8dbdedeb54",
+      "fetch_ms": 642,
+      "sha256": "c6657947a38fe1c9ffb49b32e53fab35d88f6eb62a645316be4b8e3b8bd269f9",
       "status": "data_applied",
       "players_updated": 11
     },
@@ -53,10 +53,10 @@
       "name": "lineups_fantacalcio",
       "url": "https://www.fantacalcio.it/probabili-formazioni-serie-a/",
       "records_extracted": 472,
-      "source_updated_at": "21/12/2026 10:49",
+      "source_updated_at": "22/12/2026 15:54",
       "attempts": 1,
-      "fetch_ms": 789,
-      "sha256": "4b806e2d144ad377d03173b9a1125403c2e8475e482109c80798cda317546ec3",
+      "fetch_ms": 432,
+      "sha256": "dbf381706bd0341055480f6728ee681e7b4bdf4f2206a35cabce4f97657c6c34",
       "status": "extracted",
       "records_resolved": 423,
       "players_updated": 0
@@ -67,8 +67,8 @@
       "records_extracted": 511,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 1135,
-      "sha256": "6eb4cba72ed888489a297b83a2cab3a16d429c4328dda2c9307abf5914674763",
+      "fetch_ms": 708,
+      "sha256": "5307b6fa6c925a8db317e01c14f097e240a5814e86952c75381902eaee4f8565",
       "status": "extracted",
       "records_resolved": 436,
       "players_updated": 0
@@ -79,8 +79,8 @@
       "records_extracted": 0,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 941,
-      "sha256": "0a5082b96ee36df3c263d9fd5d1380f44f42c655bce6d7d918d35ea6ea32fbb5",
+      "fetch_ms": 822,
+      "sha256": "26dc79f955019ddb9e9a4a72f04306cd1e4085f803461077b4a624f1c43bbe9c",
       "status": "reachable_no_updates",
       "records_resolved": 0,
       "players_updated": 0
