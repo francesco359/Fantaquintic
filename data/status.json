@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:33:03Z",
+  "generated_at": "2026-12-23T02:34:10Z",
   "round": 8,
   "players": 502,
   "player_updates": 23,
@@ -15,8 +15,8 @@
       "records_extracted": 80,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 862,
-      "sha256": "2e8861ce0df4e6dca3822c7525289aa97974c14f458b532353139c29c2653a5d",
+      "fetch_ms": 864,
+      "sha256": "a4433ffc2cc43bd3db3495fe9c2e4cc75ee2e4110d3b173eb923f6d2f2d1958a",
       "status": "data_applied",
       "players_updated": 11
     },
@@ -26,8 +26,8 @@
       "records_extracted": 22,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 960,
-      "sha256": "3a221e564d228889711381af4e20ab3490b187089f9ae8d0f22666eb7815cec4",
+      "fetch_ms": 1000,
+      "sha256": "4a3447f995ffe9c3202e48ca60e3d46c36d0ff22ca780fedb667186a3b1bbc37",
       "status": "data_applied",
       "players_updated": 0
     },
@@ -37,8 +37,8 @@
       "records_extracted": 0,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 1365,
-      "sha256": "83b3d0e45ce75d846905f875a61e6c4033d035cb39fb402c04020b98bbb9fd5a",
+      "fetch_ms": 726,
+      "sha256": "af363be47b2adc047be7a161e06d52805fba7b8e997f0379242ac072bca3ec1c",
       "status": "unsupported",
       "players_updated": 0
     },
@@ -46,10 +46,10 @@
       "name": "injuries_official",
       "url": "https://www.fantacalcio-online.com/it/infortunati-serie-a",
       "records_extracted": 13,
-      "source_updated_at": "22/12/2026",
+      "source_updated_at": "23/12/2026",
       "attempts": 1,
-      "fetch_ms": 959,
-      "sha256": "fcb942724d8776bcbff59fa6bd985fc4e5d03a9fea7c0e40ba5d4fc9b46d5c0f",
+      "fetch_ms": 1005,
+      "sha256": "4ccace2993f2706158264d1c88e1c45a2318a3d043ba8876dc912020366a13df",
       "status": "data_applied",
       "players_updated": 11
     },
@@ -59,8 +59,8 @@
       "records_extracted": 471,
       "source_updated_at": "22/12/2026 15:54",
       "attempts": 1,
-      "fetch_ms": 1250,
-      "sha256": "94028a5f524326f031a2f02720caea58a4746f5e13a61683cc29f343da6a4796",
+      "fetch_ms": 944,
+      "sha256": "ce87f08c6f1c42999a43504120c9449f39123019b9af240afc5ea6c08248b21a",
       "status": "extracted",
       "records_resolved": 422,
       "players_updated": 0
@@ -71,8 +71,8 @@
       "records_extracted": 511,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 1143,
-      "sha256": "44e3141297d55fb7fbd65da6a9bf1cdc6b9deb2744d13d5332fe70d2f2be69e3",
+      "fetch_ms": 398,
+      "sha256": "52aa4a152a138df7c9373582c28837be47e6bd99757ee1936e7ec269f15cd4f4",
       "status": "extracted",
       "records_resolved": 436,
       "players_updated": 0
@@ -83,8 +83,8 @@
       "records_extracted": 0,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 1387,
-      "sha256": "7cab244cc2e3764c709b7e3f2a91422f5c2c5d89eb0e6d72b922ae77df9651c3",
+      "fetch_ms": 2038,
+      "sha256": "a6fd8a4c45dad8925df2a6051fccf80b5adaa9234038cced20bf3a6767d3c6ea",
       "status": "reachable_no_updates",
       "records_resolved": 0,
       "players_updated": 0
@@ -99,16 +99,16 @@
       "single_source_bench_updates": 0,
       "sample": [
         {
-          "id": 405,
-          "name": "Pavard",
-          "club": "INT",
-          "starter": 52.0,
-          "previous_starter": 49.5,
+          "id": 92,
+          "name": "Taylor K.",
+          "club": "LAZ",
+          "starter": 67.5,
+          "previous_starter": 72.5,
           "confidence": "medium",
           "rule": "consensus",
           "sources": {
-            "lineups_fantacalcio": 55.0,
-            "lineups_sosfanta": 49.0
+            "lineups_fantacalcio": 75.0,
+            "lineups_sosfanta": 60.0
           }
         }
       ],
@@ -629,5 +629,5 @@
     "config_calendario_scaduto:aggiornare_round_e_fixtures"
   ],
   "errors": [],
-  "duration_ms": 2406
+  "duration_ms": 3024
 }
