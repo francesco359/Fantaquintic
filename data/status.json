@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T19:07:18Z",
+  "generated_at": "2026-12-24T00:29:25Z",
   "round": 8,
   "players": 502,
-  "player_updates": 28,
+  "player_updates": 22,
   "fresh_player_data": true,
   "data_confirmed": true,
   "sources_ok": 5,
@@ -15,10 +15,10 @@
       "records_extracted": 79,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 891,
-      "sha256": "a20f51787614c88d91720539f53295ae20f99aed6a069bc3095e0cc28ecea745",
+      "fetch_ms": 786,
+      "sha256": "b5799201d61802e969394fc3a73cc2dc17f1df17c336d642da029a61d542feda",
       "status": "data_applied",
-      "players_updated": 15
+      "players_updated": 11
     },
     {
       "name": "injuries_sky",
@@ -26,8 +26,8 @@
       "records_extracted": 22,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 660,
-      "sha256": "4b6aaa6cdffbc5ffaab921533191dfa51bbfc06deb829a69beec77620f070e03",
+      "fetch_ms": 998,
+      "sha256": "4a00a04c62d857b9a3edf404a75a6c9d1e2397b5797fb6fedad36558b884fde7",
       "status": "data_applied",
       "players_updated": 0
     },
@@ -37,8 +37,8 @@
       "records_extracted": 0,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 964,
-      "sha256": "2ee00c2b06a9f496262f8da4c60a79b10640271d8e985cb535a1b2b4f52f431b",
+      "fetch_ms": 881,
+      "sha256": "d88ff33015487af55d1cd661df19dc6399894aeeaec1f0a35ae2cfed83502c79",
       "status": "unsupported",
       "players_updated": 0
     },
@@ -46,10 +46,10 @@
       "name": "injuries_official",
       "url": "https://www.fantacalcio-online.com/it/infortunati-serie-a",
       "records_extracted": 13,
-      "source_updated_at": "23/12/2026",
+      "source_updated_at": "24/12/2026",
       "attempts": 1,
-      "fetch_ms": 867,
-      "sha256": "8df2b73077ce464fce450669f6ff2a67e4c69d9ffff1f466f8693f7cdad138a1",
+      "fetch_ms": 902,
+      "sha256": "6e1fcb1995a08665ba22b1c48da0692ce7f2a0331969743fd60965b26db12b16",
       "status": "data_applied",
       "players_updated": 11
     },
@@ -59,7 +59,7 @@
       "records_extracted": 471,
       "source_updated_at": "23/12/2026 15:51",
       "attempts": 1,
-      "fetch_ms": 927,
+      "fetch_ms": 979,
       "sha256": "87293da98427213aae4f1ce052529b5bce1c9ff1e3b655221583b882623bc435",
       "status": "extracted",
       "records_resolved": 422,
@@ -71,8 +71,8 @@
       "records_extracted": 510,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 698,
-      "sha256": "1026cba2dec7f0ddaa3be3976e893ba2a0e92fa69fdf785194b17885bb982196",
+      "fetch_ms": 889,
+      "sha256": "20398b7dc67c2890a0f803ff2cf086720fb1e7c16b6990fc93ea6b228d985262",
       "status": "extracted",
       "records_resolved": 437,
       "players_updated": 0
@@ -83,48 +83,21 @@
       "records_extracted": 0,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 1122,
-      "sha256": "eb8c82c9800e772d59639758df557a05f535cbe0091635f57f9f07cfa55e934e",
+      "fetch_ms": 1116,
+      "sha256": "efbc386145068e51f562131675df3e55b031c64dce5b559690b0bb7baf0a1404",
       "status": "reachable_no_updates",
       "records_resolved": 0,
       "players_updated": 0
     },
     {
       "name": "lineup_consensus",
-      "status": "data_applied",
-      "players_updated": 2,
+      "status": "insufficient_consensus",
+      "players_updated": 0,
       "configured_sources": 3,
       "minimum_sources": 2,
       "maximum_spread": 30,
       "single_source_bench_updates": 0,
-      "sample": [
-        {
-          "id": 563,
-          "name": "Dele-Bashiru",
-          "club": "LAZ",
-          "starter": 50.0,
-          "previous_starter": 100,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 60.0,
-            "lineups_sosfanta": 40.0
-          }
-        },
-        {
-          "id": 278,
-          "name": "Rovella",
-          "club": "LAZ",
-          "starter": 50.0,
-          "previous_starter": 54.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 60.0,
-            "lineups_sosfanta": 40.0
-          }
-        }
-      ],
+      "sample": [],
       "blocked_sample": [
         {
           "id": 73,
@@ -643,5 +616,5 @@
     "config_calendario_scaduto:aggiornare_round_e_fixtures"
   ],
   "errors": [],
-  "duration_ms": 2002
+  "duration_ms": 2621
 }
