@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:04:01Z",
+  "generated_at": "2026-12-25T06:24:50Z",
   "round": 8,
   "players": 502,
   "player_updates": 22,
@@ -15,8 +15,8 @@
       "records_extracted": 79,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 714,
-      "sha256": "014cd104ff9073323bc2e21682b4193677ce56781c2a01efcb769ff67228e690",
+      "fetch_ms": 583,
+      "sha256": "da8f588c0e3e2ee9b36c530e588e82659ba2702f54a6fc083ebd6b217a326fd9",
       "status": "data_applied",
       "players_updated": 11
     },
@@ -26,8 +26,8 @@
       "records_extracted": 22,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 1057,
-      "sha256": "eca2eab2f97ec91ad99cea95404240aa6f7a2b93ca5da6fe3598a7ac301d348a",
+      "fetch_ms": 1225,
+      "sha256": "a0a8e80cc5acf519965d270b03dd0d0a62db696ecf9fd2d9d2bbfa1a9fd6d327",
       "status": "data_applied",
       "players_updated": 0
     },
@@ -37,8 +37,8 @@
       "records_extracted": 0,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 810,
-      "sha256": "6a1a9660551c43532d421273ce2530eb4f15b60b824497879bc80ef49eec0e5b",
+      "fetch_ms": 1078,
+      "sha256": "eff8a1ef1bf57d26d132578337387fef069fb9f70b92e5a3718e839d2225d5e3",
       "status": "unsupported",
       "players_updated": 0
     },
@@ -48,8 +48,8 @@
       "records_extracted": 13,
       "source_updated_at": "25/12/2026",
       "attempts": 1,
-      "fetch_ms": 822,
-      "sha256": "bbb378cbcdfb0b40d6cdd49caf1247fcb64fa56940611f211df42fe7b87c9018",
+      "fetch_ms": 1038,
+      "sha256": "56e9f31d57889c1353cb0baf88bd7505b1741f6d796a88329f8d681eaea58ce7",
       "status": "data_applied",
       "players_updated": 11
     },
@@ -59,7 +59,7 @@
       "records_extracted": 471,
       "source_updated_at": "24/12/2026 12:04",
       "attempts": 1,
-      "fetch_ms": 904,
+      "fetch_ms": 724,
       "sha256": "21c76e3bcf9493e5342fa460db6d129e1a03fcd77d567abd966a2bff669fb2fd",
       "status": "extracted",
       "records_resolved": 422,
@@ -71,8 +71,8 @@
       "records_extracted": 510,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 927,
-      "sha256": "ce041cc7c60014ec91a0a8a0195e18fade44541645714ea037053df0792db012",
+      "fetch_ms": 1117,
+      "sha256": "ad158a53881d389aa353c515f0f4d7284df45f81616aec494c52be289a7a40c1",
       "status": "extracted",
       "records_resolved": 437,
       "players_updated": 0
@@ -83,8 +83,8 @@
       "records_extracted": 0,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 1401,
-      "sha256": "f6ab7a177ebfd09a96ba31ca744f76176549ff14cd1c988ea5a967752ffce821",
+      "fetch_ms": 1238,
+      "sha256": "55ca40d0852d403ba33516c1402c011764704823dff57dd926f99367586c08df",
       "status": "reachable_no_updates",
       "records_resolved": 0,
       "players_updated": 0
@@ -616,5 +616,5 @@
     "config_calendario_scaduto:aggiornare_round_e_fixtures"
   ],
   "errors": [],
-  "duration_ms": 2395
+  "duration_ms": 2195
 }
