@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:01:22Z",
+  "generated_at": "2026-12-27T01:40:22Z",
   "round": 8,
   "players": 502,
   "player_updates": 22,
@@ -15,8 +15,8 @@
       "records_extracted": 78,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 502,
-      "sha256": "bd2569d41c5d5be798ea0006cc20e1702fd962a7b35a948b6ef10cc8fbe4e742",
+      "fetch_ms": 528,
+      "sha256": "a3309eaf843dd71d855eb4ab8a86b511b940d8301f87d44e1166588dc6bdd356",
       "status": "data_applied",
       "players_updated": 11
     },
@@ -26,8 +26,8 @@
       "records_extracted": 22,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 433,
-      "sha256": "3a576d056aeaf2babec0c952c5418a156a97141e81f58c5b3886f2f78947ad34",
+      "fetch_ms": 555,
+      "sha256": "281b2d23644dfdd3a23f5843cd3e8e9d2bbbf04f0685c478257c24f15fa2108b",
       "status": "data_applied",
       "players_updated": 0
     },
@@ -37,8 +37,8 @@
       "records_extracted": 0,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 668,
-      "sha256": "aff2b16eca602e5002732000014b17ae751890e6b6d43830522cf60fc3cc73ca",
+      "fetch_ms": 610,
+      "sha256": "9de7cef112788019430d34011568189fb4a4d498330319c14c419726052897da",
       "status": "unsupported",
       "players_updated": 0
     },
@@ -46,10 +46,10 @@
       "name": "injuries_official",
       "url": "https://www.fantacalcio-online.com/it/infortunati-serie-a",
       "records_extracted": 13,
-      "source_updated_at": "26/12/2026",
+      "source_updated_at": "27/12/2026",
       "attempts": 1,
-      "fetch_ms": 606,
-      "sha256": "be80854f52f354babb1e5c8296d2ddd3646378f222ccbf696b8b589d0b57ef66",
+      "fetch_ms": 518,
+      "sha256": "54bf6502382fc4c4e7c8c75dcaa17fe2ee77f09d031a600943c337aa93c1638b",
       "status": "data_applied",
       "players_updated": 11
     },
@@ -59,7 +59,7 @@
       "records_extracted": 471,
       "source_updated_at": "24/12/2026 12:04",
       "attempts": 1,
-      "fetch_ms": 740,
+      "fetch_ms": 342,
       "sha256": "8a0b163a9363a6f223e5c80c6ca61da6071539249308722b71594e62400f743d",
       "status": "extracted",
       "records_resolved": 422,
@@ -71,8 +71,8 @@
       "records_extracted": 510,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 568,
-      "sha256": "389ad29fbe9cb69c2e999b984e82c50409795b74f198578ae0d68b9767e67f23",
+      "fetch_ms": 472,
+      "sha256": "8c5831d377882d8f0828d8e72a78d26e5d250daed60ea3f5ddf7676bba406ee1",
       "status": "extracted",
       "records_resolved": 437,
       "players_updated": 0
@@ -83,8 +83,8 @@
       "records_extracted": 0,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 1176,
-      "sha256": "bf20e4fe1833b0a4886540e6d3c56833849df54b330a81345728d4d07827ed27",
+      "fetch_ms": 944,
+      "sha256": "88bd52d843c6387589411ac457faad9acd09c62eb7fa346e55cf8c9cb0fc28fa",
       "status": "reachable_no_updates",
       "records_resolved": 0,
       "players_updated": 0
@@ -616,5 +616,5 @@
     "config_calendario_scaduto:aggiornare_round_e_fixtures"
   ],
   "errors": [],
-  "duration_ms": 2631
+  "duration_ms": 1843
 }
