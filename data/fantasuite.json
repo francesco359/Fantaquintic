@@ -1,9 +1,9 @@
 {
   "schema_version": 8,
-  "generated_at": "2026-12-27T22:27:06Z",
+  "generated_at": "2026-12-28T06:55:28Z",
   "aggiornamento_riuscito": true,
   "dati_precedenti_mantenuti": false,
-  "giocatori_cambiati": 28,
+  "giocatori_cambiati": 27,
   "fonti": [
     {
       "name": "injuries_sos",
@@ -11,8 +11,8 @@
       "records_extracted": 74,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 740,
-      "sha256": "333cb36cdc8cdc13cd15fdab80bf7d2e655d98eea577939fe2a860aaa39f6b9f",
+      "fetch_ms": 837,
+      "sha256": "4ea913e32cd97360e93294456ee651a05b214b2c2ba2e17e0e2b4a1cf0823649",
       "status": "data_applied",
       "players_updated": 13
     },
@@ -22,8 +22,8 @@
       "records_extracted": 22,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 1072,
-      "sha256": "f336b0b00aa51fc9d73dcaf96a3f91d3e60b8322d725b8c59d187a75a2a4e174",
+      "fetch_ms": 891,
+      "sha256": "d8afa5950ba1ed4c517d158dd4cf99326d5735563b61708ad7e990351f59c2b8",
       "status": "data_applied",
       "players_updated": 0
     },
@@ -33,21 +33,21 @@
       "records_extracted": 0,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 971,
-      "sha256": "83e9cc1e5a0e380ec75d1901a231cfaec4a6090071d6c837239b9b51156fc7f6",
+      "fetch_ms": 1052,
+      "sha256": "7820909910d66801a972a10d715beee966ae154af757cb4834da6d5d2c067853",
       "status": "unsupported",
       "players_updated": 0
     },
     {
       "name": "injuries_official",
       "url": "https://www.fantacalcio-online.com/it/infortunati-serie-a",
-      "records_extracted": 15,
-      "source_updated_at": "27/12/2026",
+      "records_extracted": 16,
+      "source_updated_at": "28/12/2026",
       "attempts": 1,
-      "fetch_ms": 719,
-      "sha256": "4a927022b4c248c684f639b8f1a5424ca981d79b2b19a2cae912a2f523a6447e",
+      "fetch_ms": 799,
+      "sha256": "b1860ca18e39bdf978a824d9102806b5a6d213c9762f90de35e4ad7bb5f35b54",
       "status": "data_applied",
-      "players_updated": 13
+      "players_updated": 14
     },
     {
       "name": "lineups_fantacalcio",
@@ -55,7 +55,7 @@
       "records_extracted": 471,
       "source_updated_at": "24/12/2026 12:04",
       "attempts": 1,
-      "fetch_ms": 899,
+      "fetch_ms": 595,
       "sha256": "b55464861127e3bba177fab096da8aea02beb70ef7c9fd61f630618725976e25",
       "status": "extracted",
       "records_resolved": 422,
@@ -67,8 +67,8 @@
       "records_extracted": 515,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 913,
-      "sha256": "aa15f3026aced3748f6023b45021872c1bb321a9bc3fe6e6aa57f374c984c2f6",
+      "fetch_ms": 971,
+      "sha256": "a462dd97ae7c78b698445879eb05503a20c4005cc8f25c2e0beb11211e6f421c",
       "status": "extracted",
       "records_resolved": 440,
       "players_updated": 0
@@ -79,48 +79,21 @@
       "records_extracted": 0,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 1286,
-      "sha256": "e49f44019cac6c881918b03f47dc5b7135a127d3ae6a871d29ad19f9aae99b1a",
+      "fetch_ms": 1327,
+      "sha256": "2195993987921fcbfcd0ae5517224756833aff7c35b230c4edd187b4447c3e07",
       "status": "reachable_no_updates",
       "records_resolved": 0,
       "players_updated": 0
     },
     {
       "name": "lineup_consensus",
-      "status": "data_applied",
-      "players_updated": 2,
+      "status": "insufficient_consensus",
+      "players_updated": 0,
       "configured_sources": 3,
       "minimum_sources": 2,
       "maximum_spread": 30,
       "single_source_bench_updates": 0,
-      "sample": [
-        {
-          "id": 92,
-          "name": "Taylor K.",
-          "club": "LAZ",
-          "starter": 72.5,
-          "previous_starter": 63.0,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 75.0,
-            "lineups_sosfanta": 70.0
-          }
-        },
-        {
-          "id": 278,
-          "name": "Rovella",
-          "club": "LAZ",
-          "starter": 45.0,
-          "previous_starter": 50.0,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 60.0,
-            "lineups_sosfanta": 30.0
-          }
-        }
-      ],
+      "sample": [],
       "blocked_sample": [
         {
           "id": 73,
