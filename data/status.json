@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28T19:13:12Z",
+  "generated_at": "2026-12-29T03:02:41Z",
   "round": 8,
   "players": 502,
-  "player_updates": 41,
+  "player_updates": 28,
   "fresh_player_data": true,
   "data_confirmed": true,
   "sources_ok": 5,
@@ -15,10 +15,10 @@
       "records_extracted": 76,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 699,
-      "sha256": "a268cffecdb27629b1bbd778ff54c7f1ad187e5f351a5f2c23b1ffea553cd79c",
+      "fetch_ms": 748,
+      "sha256": "e0a075a53baa042af6107bb7a4566e51e4917d4cb294662bc852a5d27a21fe95",
       "status": "data_applied",
-      "players_updated": 16
+      "players_updated": 14
     },
     {
       "name": "injuries_sky",
@@ -26,8 +26,8 @@
       "records_extracted": 22,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 655,
-      "sha256": "f7cbbd60761a3af11931c0d22519dc5bd22a7a244f70b4ebf403141284f48410",
+      "fetch_ms": 875,
+      "sha256": "8831ff8accfd93ebd33cca4830d2b84d6ec9ca945696384028781be260323798",
       "status": "data_applied",
       "players_updated": 0
     },
@@ -37,8 +37,8 @@
       "records_extracted": 0,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 976,
-      "sha256": "7820909910d66801a972a10d715beee966ae154af757cb4834da6d5d2c067853",
+      "fetch_ms": 978,
+      "sha256": "1c625c47b190d8fbbd998dd2acdeea8a90f22dd0d30a013ff0efec426abe3136",
       "status": "unsupported",
       "players_updated": 0
     },
@@ -46,10 +46,10 @@
       "name": "injuries_official",
       "url": "https://www.fantacalcio-online.com/it/infortunati-serie-a",
       "records_extracted": 16,
-      "source_updated_at": "28/12/2026",
+      "source_updated_at": "29/12/2026",
       "attempts": 1,
-      "fetch_ms": 726,
-      "sha256": "1647037e28605c8d97af06ff4c8e242cc313cb3b04d30f3f5ccc47b6f89b69c4",
+      "fetch_ms": 701,
+      "sha256": "95dc54c76a3a71779abb1c33484f14c38414f9014e0b1d338afebf5a9c036596",
       "status": "data_applied",
       "players_updated": 14
     },
@@ -59,7 +59,7 @@
       "records_extracted": 473,
       "source_updated_at": "28/12/2026 10:03",
       "attempts": 1,
-      "fetch_ms": 866,
+      "fetch_ms": 585,
       "sha256": "6618d43eed26f5ae6a6ef4e1dd28d7116fd60691651747f70458e12d2fe2cc30",
       "status": "extracted",
       "records_resolved": 424,
@@ -71,8 +71,8 @@
       "records_extracted": 515,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 898,
-      "sha256": "bc8669328bb8b55e1ee3a92a6a2a3b19dc4f760ec692884478f5ef8c903edef7",
+      "fetch_ms": 832,
+      "sha256": "8fc94bdd24489e8a3afcd4d34f30ec66d7d5f79b8fd592f0f72971536dd8af3b",
       "status": "extracted",
       "records_resolved": 440,
       "players_updated": 0
@@ -83,164 +83,21 @@
       "records_extracted": 0,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 1424,
-      "sha256": "a8fb1c03750f81393a2813b3c12ea4866f4203e4a01d8197385ab52a7d88dab1",
+      "fetch_ms": 1277,
+      "sha256": "35e1b427bdcc544007fad9908df00bbbc30f3943b2e2dd5bdc57e85c548c1e03",
       "status": "reachable_no_updates",
       "records_resolved": 0,
       "players_updated": 0
     },
     {
       "name": "lineup_consensus",
-      "status": "data_applied",
-      "players_updated": 11,
+      "status": "insufficient_consensus",
+      "players_updated": 0,
       "configured_sources": 3,
       "minimum_sources": 2,
       "maximum_spread": 30,
-      "single_source_bench_updates": 1,
-      "sample": [
-        {
-          "id": 455,
-          "name": "Pongracic",
-          "club": "FIO",
-          "starter": 17.5,
-          "previous_starter": 0,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 30.0,
-            "lineups_sosfanta": 5.0
-          }
-        },
-        {
-          "id": 210,
-          "name": "Gnonto",
-          "club": "FIO",
-          "starter": 44.5,
-          "previous_starter": 54.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 40.0,
-            "lineups_sosfanta": 49.0
-          }
-        },
-        {
-          "id": 185,
-          "name": "Wesley",
-          "club": "ROM",
-          "starter": 55.5,
-          "previous_starter": 53.0,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 60.0,
-            "lineups_sosfanta": 51.0
-          }
-        },
-        {
-          "id": 412,
-          "name": "Rensch",
-          "club": "ROM",
-          "starter": 44.5,
-          "previous_starter": 47.0,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 40.0,
-            "lineups_sosfanta": 49.0
-          }
-        },
-        {
-          "id": 165,
-          "name": "Pellegrini Lo.",
-          "club": "ROM",
-          "starter": 17.5,
-          "previous_starter": 10.0,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 30.0,
-            "lineups_sosfanta": 5.0
-          }
-        },
-        {
-          "id": 55,
-          "name": "Carlos Augusto",
-          "club": "INT",
-          "starter": 25.0,
-          "previous_starter": 100,
-          "confidence": "low",
-          "rule": "single_source_bench_downgrade",
-          "sources": {
-            "lineups_fantacalcio": 25.0
-          }
-        },
-        {
-          "id": 10,
-          "name": "Tiago Gabriel",
-          "club": "LEC",
-          "starter": 85.0,
-          "previous_starter": 90.0,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 75.0,
-            "lineups_sosfanta": 95.0
-          }
-        },
-        {
-          "id": 309,
-          "name": "Ngom",
-          "club": "LEC",
-          "starter": 87.5,
-          "previous_starter": 97.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 80.0,
-            "lineups_sosfanta": 95.0
-          }
-        },
-        {
-          "id": 308,
-          "name": "Maleh",
-          "club": "LEC",
-          "starter": 87.5,
-          "previous_starter": 97.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 80.0,
-            "lineups_sosfanta": 95.0
-          }
-        },
-        {
-          "id": 408,
-          "name": "Gallo",
-          "club": "LEC",
-          "starter": 92.5,
-          "previous_starter": 97.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 90.0,
-            "lineups_sosfanta": 95.0
-          }
-        },
-        {
-          "id": 562,
-          "name": "N'Dri",
-          "club": "LEC",
-          "starter": 44.5,
-          "previous_starter": 54.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 40.0,
-            "lineups_sosfanta": 49.0
-          }
-        }
-      ],
+      "single_source_bench_updates": 0,
+      "sample": [],
       "blocked_sample": [
         {
           "id": 73,
@@ -760,5 +617,5 @@
     "config_calendario_scaduto:aggiornare_round_e_fixtures"
   ],
   "errors": [],
-  "duration_ms": 2213
+  "duration_ms": 2110
 }
