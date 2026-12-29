@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T03:02:41Z",
+  "generated_at": "2026-12-29T12:46:58Z",
   "round": 8,
   "players": 502,
-  "player_updates": 28,
+  "player_updates": 34,
   "fresh_player_data": true,
   "data_confirmed": true,
   "sources_ok": 5,
@@ -15,8 +15,8 @@
       "records_extracted": 76,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 748,
-      "sha256": "e0a075a53baa042af6107bb7a4566e51e4917d4cb294662bc852a5d27a21fe95",
+      "fetch_ms": 689,
+      "sha256": "521a2159ff587b23d35135139ee8004bf2bd7fe9c02587f7fe7120e693e0065b",
       "status": "data_applied",
       "players_updated": 14
     },
@@ -26,8 +26,8 @@
       "records_extracted": 22,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 875,
-      "sha256": "8831ff8accfd93ebd33cca4830d2b84d6ec9ca945696384028781be260323798",
+      "fetch_ms": 625,
+      "sha256": "54c3f55bfa622e9e5aa9de7feda7252d836061a9513902bed30def6be70f241c",
       "status": "data_applied",
       "players_updated": 0
     },
@@ -37,32 +37,32 @@
       "records_extracted": 0,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 978,
-      "sha256": "1c625c47b190d8fbbd998dd2acdeea8a90f22dd0d30a013ff0efec426abe3136",
+      "fetch_ms": 392,
+      "sha256": "d10c501ec2062d3b73a03b689e342e3ba4b66544d801d11f6f25f8553c4bfcf8",
       "status": "unsupported",
       "players_updated": 0
     },
     {
       "name": "injuries_official",
       "url": "https://www.fantacalcio-online.com/it/infortunati-serie-a",
-      "records_extracted": 16,
+      "records_extracted": 18,
       "source_updated_at": "29/12/2026",
       "attempts": 1,
-      "fetch_ms": 701,
-      "sha256": "95dc54c76a3a71779abb1c33484f14c38414f9014e0b1d338afebf5a9c036596",
+      "fetch_ms": 553,
+      "sha256": "1a56672512e1c63f06a2a014de45a812de0d96d0c60c37a2f369d5ce7aa42c1d",
       "status": "data_applied",
-      "players_updated": 14
+      "players_updated": 16
     },
     {
       "name": "lineups_fantacalcio",
       "url": "https://www.fantacalcio.it/probabili-formazioni-serie-a/",
-      "records_extracted": 473,
-      "source_updated_at": "28/12/2026 10:03",
+      "records_extracted": 471,
+      "source_updated_at": "29/12/2026 10:27",
       "attempts": 1,
-      "fetch_ms": 585,
-      "sha256": "6618d43eed26f5ae6a6ef4e1dd28d7116fd60691651747f70458e12d2fe2cc30",
+      "fetch_ms": 449,
+      "sha256": "d40208a7c51a408d2fa15f96899ee334609c54799c805a6d41d504e487d28beb",
       "status": "extracted",
-      "records_resolved": 424,
+      "records_resolved": 422,
       "players_updated": 0
     },
     {
@@ -71,8 +71,8 @@
       "records_extracted": 515,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 832,
-      "sha256": "8fc94bdd24489e8a3afcd4d34f30ec66d7d5f79b8fd592f0f72971536dd8af3b",
+      "fetch_ms": 595,
+      "sha256": "810b68193f8247943ddb92758af34ff1b88cb39b1a90729dddf12bf394ae5854",
       "status": "extracted",
       "records_resolved": 440,
       "players_updated": 0
@@ -83,21 +83,74 @@
       "records_extracted": 0,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 1277,
-      "sha256": "35e1b427bdcc544007fad9908df00bbbc30f3943b2e2dd5bdc57e85c548c1e03",
+      "fetch_ms": 830,
+      "sha256": "ad600c911ce94a1e4d01fd940c4e2d1cb06d438f204912b0d66c72cc6ad02d25",
       "status": "reachable_no_updates",
       "records_resolved": 0,
       "players_updated": 0
     },
     {
       "name": "lineup_consensus",
-      "status": "insufficient_consensus",
-      "players_updated": 0,
+      "status": "data_applied",
+      "players_updated": 4,
       "configured_sources": 3,
       "minimum_sources": 2,
       "maximum_spread": 30,
       "single_source_bench_updates": 0,
-      "sample": [],
+      "sample": [
+        {
+          "id": 136,
+          "name": "Baldanzi",
+          "club": "GEN",
+          "starter": 50.0,
+          "previous_starter": 42.5,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 55.0,
+            "lineups_sosfanta": 45.0
+          }
+        },
+        {
+          "id": 418,
+          "name": "Leite",
+          "club": "LAZ",
+          "starter": 87.5,
+          "previous_starter": 55.5,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 80.0,
+            "lineups_sosfanta": 95.0
+          }
+        },
+        {
+          "id": 92,
+          "name": "Taylor K.",
+          "club": "LAZ",
+          "starter": 77.5,
+          "previous_starter": 72.5,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 85.0,
+            "lineups_sosfanta": 70.0
+          }
+        },
+        {
+          "id": 28,
+          "name": "Balerdi",
+          "club": "ROM",
+          "starter": 87.5,
+          "previous_starter": 97.5,
+          "confidence": "medium",
+          "rule": "consensus",
+          "sources": {
+            "lineups_fantacalcio": 80.0,
+            "lineups_sosfanta": 95.0
+          }
+        }
+      ],
       "blocked_sample": [
         {
           "id": 73,
@@ -186,7 +239,7 @@
           "name": "Vitinha O.",
           "reason": "spread_exceeded",
           "sources": {
-            "lineups_fantacalcio": 60.0,
+            "lineups_fantacalcio": 40.0,
             "lineups_sosfanta": 5.0
           }
         },
@@ -224,23 +277,6 @@
           "sources": {
             "lineups_fantacalcio": 55.0,
             "lineups_sosfanta": 5.0
-          }
-        },
-        {
-          "id": 418,
-          "name": "Leite",
-          "reason": "spread_exceeded",
-          "sources": {
-            "lineups_fantacalcio": 60.0,
-            "lineups_sosfanta": 95.0
-          }
-        },
-        {
-          "id": 130,
-          "name": "Doekhi",
-          "reason": "only_one_source",
-          "sources": {
-            "lineups_fantacalcio": 50.0
           }
         },
         {
@@ -424,12 +460,22 @@
           }
         },
         {
-          "id": 28,
-          "name": "Balerdi",
+          "id": 31,
+          "name": "Hermoso",
           "reason": "spread_exceeded",
           "sources": {
-            "lineups_fantacalcio": 60.0,
+            "lineups_fantacalcio": 55.0,
             "lineups_sosfanta": 95.0
+          }
+        },
+        {
+          "id": 185,
+          "name": "Wesley",
+          "reason": "unavailable_conflict",
+          "starter": 55.5,
+          "sources": {
+            "lineups_fantacalcio": 60.0,
+            "lineups_sosfanta": 51.0
           }
         },
         {
@@ -441,20 +487,30 @@
           }
         },
         {
-          "id": 432,
-          "name": "Ghilardi",
+          "id": 107,
+          "name": "Koulierakis",
           "reason": "spread_exceeded",
           "sources": {
-            "lineups_fantacalcio": 50.0,
+            "lineups_fantacalcio": 45.0,
             "lineups_sosfanta": 5.0
           }
         },
         {
-          "id": 33,
-          "name": "Mancini",
-          "reason": "only_one_source",
+          "id": 432,
+          "name": "Ghilardi",
+          "reason": "spread_exceeded",
           "sources": {
-            "lineups_fantacalcio": 40.0
+            "lineups_fantacalcio": 40.0,
+            "lineups_sosfanta": 5.0
+          }
+        },
+        {
+          "id": 116,
+          "name": "Pisilli",
+          "reason": "spread_exceeded",
+          "sources": {
+            "lineups_fantacalcio": 60.0,
+            "lineups_sosfanta": 5.0
           }
         }
       ]
@@ -617,5 +673,5 @@
     "config_calendario_scaduto:aggiornare_round_e_fixtures"
   ],
   "errors": [],
-  "duration_ms": 2110
+  "duration_ms": 2403
 }
