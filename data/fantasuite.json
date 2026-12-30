@@ -1,9 +1,9 @@
 {
   "schema_version": 8,
-  "generated_at": "2026-12-30T02:46:46Z",
+  "generated_at": "2026-12-30T11:59:03Z",
   "aggiornamento_riuscito": true,
   "dati_precedenti_mantenuti": false,
-  "giocatori_cambiati": 35,
+  "giocatori_cambiati": 31,
   "fonti": [
     {
       "name": "injuries_sos",
@@ -11,10 +11,10 @@
       "records_extracted": 76,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 904,
-      "sha256": "fd5b0aacb968f421e563524a86a70b3092ec383db077628ba68f6523a1549d85",
+      "fetch_ms": 809,
+      "sha256": "271b1a50c947ea917db8d98fe02289f1ff5824a581806700fdb9e37f8877a906",
       "status": "data_applied",
-      "players_updated": 19
+      "players_updated": 15
     },
     {
       "name": "injuries_sky",
@@ -22,8 +22,8 @@
       "records_extracted": 22,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 1137,
-      "sha256": "0cb218961f34176edba0ccdfa8ee6318cb0f0b81820efd645d034a5350030b5b",
+      "fetch_ms": 294,
+      "sha256": "e6f0aa08d1afcc308a34f2c660dbe11583ce398087d43287874c5febad16c55d",
       "status": "data_applied",
       "players_updated": 0
     },
@@ -33,8 +33,8 @@
       "records_extracted": 0,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 742,
-      "sha256": "d10c501ec2062d3b73a03b689e342e3ba4b66544d801d11f6f25f8553c4bfcf8",
+      "fetch_ms": 847,
+      "sha256": "314e3a09bd61f7a9271e6a8ece77adfbbab1f63ee8a4c223b32133075c4be638",
       "status": "unsupported",
       "players_updated": 0
     },
@@ -44,19 +44,19 @@
       "records_extracted": 18,
       "source_updated_at": "30/12/2026",
       "attempts": 1,
-      "fetch_ms": 774,
-      "sha256": "149dc43ba5ff66f3387b056ae0641baf9bf1a60bf16c70f570ce72170914a164",
+      "fetch_ms": 768,
+      "sha256": "340e467b9fa080ad5c7125c95b3f1d9c18cda7a0db24e25a69f0a73afe3d9cc2",
       "status": "data_applied",
       "players_updated": 15
     },
     {
       "name": "lineups_fantacalcio",
       "url": "https://www.fantacalcio.it/probabili-formazioni-serie-a/",
-      "records_extracted": 471,
-      "source_updated_at": "29/12/2026 19:39",
+      "records_extracted": 470,
+      "source_updated_at": "30/12/2026 09:59",
       "attempts": 1,
-      "fetch_ms": 506,
-      "sha256": "29cd16339afe41668032fc14a01ffe5b42e8853049d69cb1c5225cebe155ef03",
+      "fetch_ms": 1215,
+      "sha256": "00de476ded1c13b2ce6cd2dc487d61085ab47001e77ebfcdab6b02dfa1a5e434",
       "status": "extracted",
       "records_resolved": 421,
       "players_updated": 0
@@ -67,8 +67,8 @@
       "records_extracted": 515,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 456,
-      "sha256": "0c92338f2890b644e084c7944c7715835d351f32c30ef883fda5b6bf44cb3777",
+      "fetch_ms": 984,
+      "sha256": "79fe443f6c31741567e7f8b09e8bf033067ff28155ee072ba5072a634e5940f1",
       "status": "extracted",
       "records_resolved": 440,
       "players_updated": 0
@@ -79,8 +79,8 @@
       "records_extracted": 0,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 1457,
-      "sha256": "1cf4fffdffb3b7747c935ae92e9d218d79c233f86bea5431c433e41a5091cbf7",
+      "fetch_ms": 1422,
+      "sha256": "b7b9bcc70c900c46a5c1ac39d591fe4d58f6b127fd998f82232fa4fe40485e29",
       "status": "reachable_no_updates",
       "records_resolved": 0,
       "players_updated": 0
@@ -95,16 +95,16 @@
       "single_source_bench_updates": 0,
       "sample": [
         {
-          "id": 439,
-          "name": "Ehizibue",
-          "club": "GEN",
-          "starter": 65.5,
-          "previous_starter": 67.5,
+          "id": 453,
+          "name": "Smolcic I.",
+          "club": "COM",
+          "starter": 20.0,
+          "previous_starter": 40.0,
           "confidence": "medium",
           "rule": "consensus",
           "sources": {
-            "lineups_fantacalcio": 80.0,
-            "lineups_sosfanta": 51.0
+            "lineups_fantacalcio": 35.0,
+            "lineups_sosfanta": 5.0
           }
         }
       ],
@@ -514,6 +514,7 @@
     "injuries_sky:informazioni sulle modifiche contrattuali",
     "injuries_sky:o per",
     "injuries_sky:contatti",
+    "injuries_official:FERGUSON Lewis",
     "injuries_official:BAH Muhammed",
     "injuries_official:KONE Ismaël",
     "lineups_fantacalcio:Deiola",
@@ -546,7 +547,6 @@
     "lineups_fantacalcio:Dossena",
     "lineups_fantacalcio:Papaccioli",
     "lineups_fantacalcio:Liberali",
-    "lineups_fantacalcio:Cassano R.",
     "lineups_fantacalcio:Coulibaly L.",
     "lineups_fantacalcio:Borbei",
     "lineups_fantacalcio:Fatah",
