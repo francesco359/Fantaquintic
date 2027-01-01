@@ -1,6 +1,6 @@
 {
   "schema": "FantaSuite.latest.v6.9",
-  "generated_at": "2026-12-31T23:43:05Z",
+  "generated_at": "2027-01-01T07:13:17Z",
   "round": 8,
   "players": [
     {
@@ -710,7 +710,7 @@
       "availability_type": "injury",
       "expected_return": "23/02/2027",
       "updated_by": "injuries_official",
-      "updated_at": "2026-12-31T23:43:05Z",
+      "updated_at": "2027-01-01T07:13:17Z",
       "expected_minutes": 0.0,
       "expected_vote": 0.0,
       "expected_fantavote": 0.0,
@@ -1749,7 +1749,7 @@
       "coachScore": 62.0,
       "surpriseEligible": false,
       "updated_by": "injuries_official",
-      "updated_at": "2026-12-31T23:43:05Z",
+      "updated_at": "2027-01-01T07:13:17Z",
       "expected_minutes": 0.0,
       "base_expected_vote": 8.0,
       "base_expected_fantavote": 7.25,
@@ -1988,7 +1988,7 @@
       "availability_type": "injury",
       "reason": "Sindrome femoro-rotulea al ginocchio",
       "updated_by": "injuries_official",
-      "updated_at": "2026-12-31T23:43:05Z",
+      "updated_at": "2027-01-01T07:13:17Z",
       "expected_return": "01/01/2027",
       "expected_minutes": 0.0,
       "expected_vote": 0.0,
@@ -2067,7 +2067,7 @@
       "coachScore": 38.0,
       "surpriseEligible": true,
       "updated_by": "injuries_official",
-      "updated_at": "2026-12-31T23:43:05Z",
+      "updated_at": "2027-01-01T07:13:17Z",
       "expected_minutes": 0.0,
       "base_expected_vote": 5.4,
       "base_expected_fantavote": 6.26,
@@ -2751,7 +2751,7 @@
       "reason": "Distorsione alla caviglia destra senza lesioni ossee né danni capsulo-legamentosi",
       "availability_type": "injury",
       "updated_by": "injuries_official",
-      "updated_at": "2026-12-31T23:43:05Z",
+      "updated_at": "2027-01-01T07:13:17Z",
       "expected_return": "08/02/2027",
       "expected_minutes": 0.0,
       "expected_vote": 0.0,
@@ -3520,7 +3520,7 @@
       "reason": "Problema all'anca sinistra, entità da definire con visita specialistica",
       "availability_type": "injury",
       "updated_by": "injuries_official",
-      "updated_at": "2026-12-31T23:43:05Z",
+      "updated_at": "2027-01-01T07:13:17Z",
       "expected_minutes": 0.0,
       "base_expected_vote": 6.8,
       "base_expected_fantavote": 6.85,
@@ -5199,12 +5199,12 @@
       "team": "Paracetamomo",
       "club": "INT",
       "role": "D",
-      "efm": 6.75,
-      "starter": 92.5,
-      "appearance": 100,
-      "status": "doubt",
+      "efm": 0.0,
+      "starter": 0.0,
+      "appearance": 0.0,
+      "status": "unavailable",
       "usual": 6.3,
-      "delta": 0.45,
+      "delta": -6.3,
       "surprise": 60.9,
       "hidden": 76.7,
       "reliability": 85.3,
@@ -5212,14 +5212,14 @@
       "coach": "Cristian Chivu",
       "coachScore": 74.0,
       "surpriseEligible": false,
-      "updated_by": "injuries_sos",
-      "updated_at": "2026-12-28T19:13:12Z",
-      "expected_minutes": 77.2,
+      "updated_by": "injuries_official",
+      "updated_at": "2027-01-01T07:13:17Z",
+      "expected_minutes": 0.0,
       "base_expected_vote": 6.3,
       "base_expected_fantavote": 6.9,
-      "expected_vote": 6.22,
-      "expected_fantavote": 6.75,
-      "formation_index": 6.75,
+      "expected_vote": 0.0,
+      "expected_fantavote": 0.0,
+      "formation_index": 0.0,
       "minute_model": {
         "vote_factor": 0.9867,
         "bonus_factor": 0.8933,
@@ -5227,12 +5227,13 @@
         "individual_bonus_factor": 1.0,
         "profile_confidence": "neutral"
       },
-      "starter_probability": 0.925,
-      "appearance_probability": 1.0,
-      "expected_fantasy_average": 6.75,
+      "starter_probability": 0.0,
+      "appearance_probability": 0.0,
+      "expected_fantasy_average": 0.0,
       "surprise_score": 60.9,
-      "reason": "- Risentimento all'adduttore della coscia destra, in dubbio per la 19a.",
-      "availability_type": "injury"
+      "reason": "Lieve distorsione al ginocchio sinistro",
+      "availability_type": "injury",
+      "expected_return": "10/01/2027"
     },
     {
       "id": 130,
@@ -5297,7 +5298,7 @@
       "reason": "Lesione al bicipite femorale della coscia destra",
       "availability_type": "injury",
       "updated_by": "injuries_official",
-      "updated_at": "2026-12-31T23:43:05Z",
+      "updated_at": "2027-01-01T07:13:17Z",
       "expected_return": "29/01/2027",
       "expected_minutes": 0.0,
       "expected_vote": 0.0,
@@ -6294,7 +6295,7 @@
       "coachScore": 62.0,
       "surpriseEligible": false,
       "updated_by": "injuries_official",
-      "updated_at": "2026-12-31T23:43:05Z",
+      "updated_at": "2027-01-01T07:13:17Z",
       "expected_minutes": 0.0,
       "base_expected_vote": 6.3,
       "base_expected_fantavote": 6.46,
@@ -12428,7 +12429,7 @@
       "reason": "Distorsione importante del ginocchio sinistro, in attesa di esami strumentali",
       "availability_type": "injury",
       "updated_by": "injuries_official",
-      "updated_at": "2026-12-31T23:43:05Z",
+      "updated_at": "2027-01-01T07:13:17Z",
       "expected_minutes": 0.0,
       "expected_vote": 0.0,
       "expected_fantavote": 0.0,
@@ -12847,7 +12848,7 @@
       "expected_fantasy_average": 0.0,
       "surprise_score": 54.1,
       "updated_by": "injuries_official",
-      "updated_at": "2026-12-31T23:43:05Z",
+      "updated_at": "2027-01-01T07:13:17Z",
       "reason": "Operato per osteosintesi del quarto metacarpo della mano destra",
       "availability_type": "injury",
       "expected_return": "06/01/2027"
@@ -13594,7 +13595,7 @@
       "coachScore": 2.0,
       "surpriseEligible": false,
       "updated_by": "injuries_official",
-      "updated_at": "2026-12-31T23:43:05Z",
+      "updated_at": "2027-01-01T07:13:17Z",
       "expected_minutes": 0.0,
       "base_expected_vote": 5.79,
       "base_expected_fantavote": 5.68,
@@ -13922,7 +13923,7 @@
       "reason": "Problema alla caviglia (natura del problema non specificata)",
       "availability_type": "injury",
       "updated_by": "injuries_official",
-      "updated_at": "2026-12-31T23:43:05Z",
+      "updated_at": "2027-01-01T07:13:17Z",
       "expected_return": "13/01/2027",
       "expected_minutes": 0.0,
       "expected_vote": 0.0,
@@ -18936,7 +18937,7 @@
       "reason": "Rottura del legamento crociato del ginocchio destro, da trauma distorsivo in allenamento",
       "availability_type": "injury",
       "updated_by": "injuries_official",
-      "updated_at": "2026-12-31T23:43:05Z",
+      "updated_at": "2027-01-01T07:13:17Z",
       "expected_return": "31/07/2027",
       "expected_minutes": 0.0,
       "expected_vote": 0.0,
@@ -19883,7 +19884,7 @@
       "reason": "Nuovo infortunio al ginocchio (da accertare con esami strumentali)",
       "availability_type": "injury",
       "updated_by": "injuries_official",
-      "updated_at": "2026-12-31T23:43:05Z",
+      "updated_at": "2027-01-01T07:13:17Z",
       "expected_return": "09/02/2027",
       "expected_minutes": 0.0,
       "expected_vote": 0.0,
@@ -19962,7 +19963,7 @@
       "reason": "Problema al menisco del ginocchio destro (in valutazione, possibile intervento chirurgico o terapia conservativa)",
       "availability_type": "injury",
       "updated_by": "injuries_official",
-      "updated_at": "2026-12-31T23:43:05Z",
+      "updated_at": "2027-01-01T07:13:17Z",
       "expected_return": "08/02/2027",
       "expected_minutes": 0.0,
       "expected_vote": 0.0,
@@ -20073,11 +20074,6 @@
           "role": "P"
         },
         {
-          "id": 129,
-          "name": "Dimarco",
-          "role": "D"
-        },
-        {
           "id": 128,
           "name": "Bisseck",
           "role": "D"
@@ -20090,6 +20086,11 @@
         {
           "id": 182,
           "name": "Mangas",
+          "role": "D"
+        },
+        {
+          "id": 103,
+          "name": "Bremer",
           "role": "D"
         },
         {
@@ -20186,18 +20187,13 @@
     },
     "best_overall": {
       "module": "3-4-3",
-      "score": 79.01,
+      "score": 78.76,
       "complete": true,
       "players": [
         {
           "id": 1,
           "name": "Mandas",
           "role": "P"
-        },
-        {
-          "id": 129,
-          "name": "Dimarco",
-          "role": "D"
         },
         {
           "id": 128,
@@ -20207,6 +20203,11 @@
         {
           "id": 158,
           "name": "Tavares N.",
+          "role": "D"
+        },
+        {
+          "id": 182,
+          "name": "Mangas",
           "role": "D"
         },
         {
@@ -20249,18 +20250,13 @@
     "best_by_module": {
       "3-4-3": {
         "module": "3-4-3",
-        "score": 79.01,
+        "score": 78.76,
         "complete": true,
         "players": [
           {
             "id": 1,
             "name": "Mandas",
             "role": "P"
-          },
-          {
-            "id": 129,
-            "name": "Dimarco",
-            "role": "D"
           },
           {
             "id": 128,
@@ -20270,6 +20266,11 @@
           {
             "id": 158,
             "name": "Tavares N.",
+            "role": "D"
+          },
+          {
+            "id": 182,
+            "name": "Mangas",
             "role": "D"
           },
           {
@@ -20311,18 +20312,13 @@
       },
       "3-5-2": {
         "module": "3-5-2",
-        "score": 78.41,
+        "score": 78.16,
         "complete": true,
         "players": [
           {
             "id": 1,
             "name": "Mandas",
             "role": "P"
-          },
-          {
-            "id": 129,
-            "name": "Dimarco",
-            "role": "D"
           },
           {
             "id": 128,
@@ -20332,6 +20328,11 @@
           {
             "id": 158,
             "name": "Tavares N.",
+            "role": "D"
+          },
+          {
+            "id": 182,
+            "name": "Mangas",
             "role": "D"
           },
           {
@@ -20373,18 +20374,13 @@
       },
       "4-3-3": {
         "module": "4-3-3",
-        "score": 78.38,
+        "score": 78.08,
         "complete": true,
         "players": [
           {
             "id": 1,
             "name": "Mandas",
             "role": "P"
-          },
-          {
-            "id": 129,
-            "name": "Dimarco",
-            "role": "D"
           },
           {
             "id": 128,
@@ -20399,6 +20395,11 @@
           {
             "id": 182,
             "name": "Mangas",
+            "role": "D"
+          },
+          {
+            "id": 103,
+            "name": "Bremer",
             "role": "D"
           },
           {
@@ -20435,18 +20436,13 @@
       },
       "4-4-2": {
         "module": "4-4-2",
-        "score": 77.99,
+        "score": 77.69,
         "complete": true,
         "players": [
           {
             "id": 1,
             "name": "Mandas",
             "role": "P"
-          },
-          {
-            "id": 129,
-            "name": "Dimarco",
-            "role": "D"
           },
           {
             "id": 128,
@@ -20461,6 +20457,11 @@
           {
             "id": 182,
             "name": "Mangas",
+            "role": "D"
+          },
+          {
+            "id": 103,
+            "name": "Bremer",
             "role": "D"
           },
           {
@@ -20497,18 +20498,13 @@
       },
       "4-5-1": {
         "module": "4-5-1",
-        "score": 77.33,
+        "score": 77.03,
         "complete": true,
         "players": [
           {
             "id": 1,
             "name": "Mandas",
             "role": "P"
-          },
-          {
-            "id": 129,
-            "name": "Dimarco",
-            "role": "D"
           },
           {
             "id": 128,
@@ -20523,6 +20519,11 @@
           {
             "id": 182,
             "name": "Mangas",
+            "role": "D"
+          },
+          {
+            "id": 103,
+            "name": "Bremer",
             "role": "D"
           },
           {
@@ -20559,18 +20560,13 @@
       },
       "5-3-2": {
         "module": "5-3-2",
-        "score": 77.31,
+        "score": 76.96,
         "complete": true,
         "players": [
           {
             "id": 1,
             "name": "Mandas",
             "role": "P"
-          },
-          {
-            "id": 129,
-            "name": "Dimarco",
-            "role": "D"
           },
           {
             "id": 128,
@@ -20590,6 +20586,11 @@
           {
             "id": 103,
             "name": "Bremer",
+            "role": "D"
+          },
+          {
+            "id": 178,
+            "name": "Bracaglia",
             "role": "D"
           },
           {
@@ -20621,18 +20622,13 @@
       },
       "5-4-1": {
         "module": "5-4-1",
-        "score": 76.86,
+        "score": 76.51,
         "complete": true,
         "players": [
           {
             "id": 1,
             "name": "Mandas",
             "role": "P"
-          },
-          {
-            "id": 129,
-            "name": "Dimarco",
-            "role": "D"
           },
           {
             "id": 128,
@@ -20652,6 +20648,11 @@
           {
             "id": 103,
             "name": "Bremer",
+            "role": "D"
+          },
+          {
+            "id": 178,
+            "name": "Bracaglia",
             "role": "D"
           },
           {
@@ -20686,7 +20687,7 @@
   "validation": {
     "records": 502,
     "critical_errors": [],
-    "player_updates": 35,
+    "player_updates": 31,
     "fresh_player_data": true,
     "canonical_lineup_matching": true
   }

@@ -1,9 +1,9 @@
 {
   "schema_version": 8,
-  "generated_at": "2026-12-31T23:43:05Z",
+  "generated_at": "2027-01-01T07:13:17Z",
   "aggiornamento_riuscito": true,
   "dati_precedenti_mantenuti": false,
-  "giocatori_cambiati": 35,
+  "giocatori_cambiati": 31,
   "fonti": [
     {
       "name": "injuries_sos",
@@ -11,10 +11,10 @@
       "records_extracted": 76,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 640,
-      "sha256": "c8cf02f5e0161e8ce4e82a9e750a8b36f9ed63879bc652e7252995d96da9346c",
+      "fetch_ms": 436,
+      "sha256": "38e3ab159dc28cd543202f3ec2d1d903e5b9d8d32eb67c904a6eee17c82e0cc2",
       "status": "data_applied",
-      "players_updated": 17
+      "players_updated": 15
     },
     {
       "name": "injuries_sky",
@@ -22,8 +22,8 @@
       "records_extracted": 22,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 491,
-      "sha256": "38f604abec853573607066e9bf230ec3f7af4f4317e5a2bd5a9d85af609284a9",
+      "fetch_ms": 589,
+      "sha256": "860cad24c016dcbae52e3988f4fad2e6268c98a5f9c26f2e77318787917e11b9",
       "status": "data_applied",
       "players_updated": 0
     },
@@ -33,21 +33,21 @@
       "records_extracted": 0,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 986,
-      "sha256": "cae728ca95c17dfb9e830f41770cc084080ea54b155c4d188383fbf4c5aeba12",
+      "fetch_ms": 769,
+      "sha256": "c1479891904508c2dfc031696b0994a8fc80935647c6cbe10be6bb06af6d506f",
       "status": "unsupported",
       "players_updated": 0
     },
     {
       "name": "injuries_official",
       "url": "https://www.fantacalcio-online.com/it/infortunati-serie-a",
-      "records_extracted": 18,
+      "records_extracted": 20,
       "source_updated_at": "01/01/2027",
       "attempts": 1,
-      "fetch_ms": 976,
-      "sha256": "11515501dcb9686e572781b9cc855c1f3ca194a6efe8be36b9fae81bbcd2c340",
+      "fetch_ms": 546,
+      "sha256": "0287710478badd27409cc00b2ff24113ea538dc6aed7fddbd479c79a55fab61e",
       "status": "data_applied",
-      "players_updated": 15
+      "players_updated": 16
     },
     {
       "name": "lineups_fantacalcio",
@@ -55,7 +55,7 @@
       "records_extracted": 472,
       "source_updated_at": "31/12/2026 19:26",
       "attempts": 1,
-      "fetch_ms": 880,
+      "fetch_ms": 699,
       "sha256": "b256652836b1a9112d1b46e800fd8961db5c4dd7952444a775a63ebd6139cff6",
       "status": "extracted",
       "records_resolved": 422,
@@ -67,8 +67,8 @@
       "records_extracted": 512,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 805,
-      "sha256": "12ab2ac02780c78e1926fc3979e3fe3ed465f5dc0f5f9974dc821c56d42eedb5",
+      "fetch_ms": 312,
+      "sha256": "1ca13c53ef382eba84e7fe7169d636faee19a8561d6164abf7f0af0ac1fb2780",
       "status": "extracted",
       "records_resolved": 438,
       "players_updated": 0
@@ -79,61 +79,21 @@
       "records_extracted": 0,
       "source_updated_at": null,
       "attempts": 1,
-      "fetch_ms": 1576,
-      "sha256": "40e8e2077a51c96c09a1dd905abfac68d78c71e08d7362d9674c86afe2269987",
+      "fetch_ms": 1284,
+      "sha256": "67dbbb7614c78bc86787822680c41176fadd613c6b2b6cec53440a27df7fdab4",
       "status": "reachable_no_updates",
       "records_resolved": 0,
       "players_updated": 0
     },
     {
       "name": "lineup_consensus",
-      "status": "data_applied",
-      "players_updated": 3,
+      "status": "insufficient_consensus",
+      "players_updated": 0,
       "configured_sources": 3,
       "minimum_sources": 2,
       "maximum_spread": 30,
       "single_source_bench_updates": 0,
-      "sample": [
-        {
-          "id": 467,
-          "name": "Tchato",
-          "club": "FRO",
-          "starter": 65.5,
-          "previous_starter": 45.5,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 80.0,
-            "lineups_sosfanta": 51.0
-          }
-        },
-        {
-          "id": 431,
-          "name": "Britschgi",
-          "club": "PAR",
-          "starter": 48.0,
-          "previous_starter": 45.0,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 45.0,
-            "lineups_sosfanta": 51.0
-          }
-        },
-        {
-          "id": 329,
-          "name": "Diallo O.",
-          "club": "PAR",
-          "starter": 20.0,
-          "previous_starter": 48.0,
-          "confidence": "medium",
-          "rule": "consensus",
-          "sources": {
-            "lineups_fantacalcio": 35.0,
-            "lineups_sosfanta": 5.0
-          }
-        }
-      ],
+      "sample": [],
       "blocked_sample": [
         {
           "id": 347,
@@ -538,6 +498,7 @@
     "injuries_sky:o per",
     "injuries_sky:contatti",
     "injuries_official:FERGUSON Lewis",
+    "injuries_official:GIOVANE Santana do Nascimento",
     "injuries_official:BAH Muhammed",
     "injuries_official:KONE Ismaël",
     "lineups_fantacalcio:Deiola",
@@ -648,7 +609,6 @@
     "lineups_sosfanta:Valle - Kaiki",
     "lineups_sosfanta:Kempf - Couto",
     "lineups_sosfanta:Butez - Sanchez Ro.",
-    "lineups_sosfanta:Liberali",
-    "lineups_sosfanta:Keita M."
+    "lineups_sosfanta:Liberali"
   ]
 }
